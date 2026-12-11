@@ -1,0 +1,701 @@
+﻿Employee_ID,Employee_Name,Gender,Date_of_Birth,Age,Department,Designation,Grade,Location,Employment_Type,Joining_Date,Tenure_Years,Manager,Employment_Status,Basic_Salary,Email
+EMP0001,Rajesh Thakur,Male,1993-01-28,33,Engineering,Software Trainee,L1,Bengaluru,Permanent,2025-07-30,1.3,Meenakshi Rao,Active,18500,rajesh.thakur@acmecorp.example
+EMP0002,Aditya Menon,Male,1990-03-09,36,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2021-06-26,5.4,Rahul Bhattacharya,Active,103000,aditya.menon@acmecorp.example
+EMP0003,Anil Rao,Male,1987-12-05,38,Sales,Sales Trainee,L1,Kolkata,Permanent,2024-11-23,2,Vikas Malhotra,Active,27500,anil.rao@acmecorp.example
+EMP0004,Riya Shah,Female,1977-12-21,48,Customer Support,Senior Support Executive,L3,Delhi,Permanent,2017-11-29,9,Tapan Ghosh,Active,77500,riya.shah@acmecorp.example
+EMP0005,Sandeep Verma,Male,1989-05-07,37,Operations,Senior Operations Executive,L3,Kolkata,Permanent,2024-12-08,2,Sandeep Joshi,Active,76500,sandeep.verma@acmecorp.example
+EMP0006,Rekha Jain,Female,1995-08-30,31,Operations,Operations Manager,L4,Kolkata,Permanent,2021-10-07,5.1,Sandeep Joshi,Active,81000,rekha.jain@acmecorp.example
+EMP0007,Sandeep Sen,Male,1988-10-27,38,Engineering,Software Trainee,L1,Pune,Contract,2025-09-13,1.2,Meenakshi Rao,Active,30000,sandeep.sen@acmecorp.example
+EMP0008,Manish Das,Male,1994-01-01,32,Sales,Sales Trainee,L1,Chennai,Permanent,2016-08-08,10.3,Sunita Kapoor,Active,24000,manish.das@acmecorp.example
+EMP0009,Abhishek Yadav,Male,1992-11-24,34,Operations,Senior Operations Executive,L3,Hyderabad,Permanent,2015-11-11,11.1,Sandeep Joshi,Active,59000,abhishek.yadav@acmecorp.example
+EMP0010,Zoya Agarwal,Female,1987-12-05,38,Customer Support,Senior Support Executive,L3,Kolkata,Permanent,2014-01-15,12.9,Tapan Ghosh,On Notice,56000,zoya.agarwal@acmecorp.example
+EMP0011,Yash Yadav,Male,1977-03-23,49,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2015-05-29,11.5,Vikas Malhotra,On Leave,61000,yash.yadav@acmecorp.example
+EMP0012,Sandeep Chopra,Male,1989-11-10,37,Engineering,Software Trainee,L1,Mumbai,Permanent,2014-03-28,12.7,Rahul Bhattacharya,On Leave,30000,sandeep.chopra@acmecorp.example
+EMP0013,Ananya Sharma,Female,1988-05-30,38,Sales,Sales Executive,L2,Kolkata,Permanent,2016-03-21,10.7,Vikas Malhotra,Active,34500,ananya.sharma@acmecorp.example
+EMP0014,Vivek Desai,Male,1986-05-21,40,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2022-08-07,4.3,Rahul Bhattacharya,Active,53500,vivek.desai@acmecorp.example
+EMP0015,Neha Reddy,Female,1992-03-14,34,Marketing,Marketing Trainee,L1,Mumbai,Permanent,2019-04-10,7.6,Anirban Sen,Active,28000,neha.reddy@acmecorp.example
+EMP0016,Sandeep Nair,Male,1985-12-05,40,Human Resources,HR Trainee,L1,Hyderabad,Permanent,2021-03-07,5.7,Nandini Bose,Active,19500,sandeep.nair@acmecorp.example
+EMP0017,Gaurav Nair,Male,1980-12-07,45,Engineering,Software Engineer,L2,Delhi,Permanent,2019-10-23,7.1,Meenakshi Rao,Active,38500,gaurav.nair@acmecorp.example
+EMP0018,Ishita Saha,Female,2002-09-30,24,Engineering,Software Trainee,L1,Bengaluru,Probation,2026-08-18,0.3,Rahul Bhattacharya,Active,19500,ishita.saha@acmecorp.example
+EMP0019,Divya Mehta,Female,1979-04-14,47,Engineering,Engineering Manager,L4,Delhi,Permanent,2018-05-15,8.5,Rahul Bhattacharya,Active,114500,divya.mehta@acmecorp.example
+EMP0020,Dev Mukherjee,Male,1984-08-13,42,Engineering,Software Engineer,L2,Mumbai,Permanent,2012-01-19,14.9,Rahul Bhattacharya,Active,31000,dev.mukherjee@acmecorp.example
+EMP0021,Madhuri Jain,Female,2004-04-20,22,Sales,Sales Executive,L2,Hyderabad,Probation,2026-06-16,0.5,Sunita Kapoor,Active,33000,madhuri.jain@acmecorp.example
+EMP0022,Varun Jain,Male,2005-05-08,21,Sales,Sales Executive,L2,Bengaluru,Probation,2026-06-26,0.4,Sunita Kapoor,Active,45000,varun.jain@acmecorp.example
+EMP0023,Anjali Malhotra,Female,1994-03-28,32,Sales,Sales Trainee,L1,Chennai,Permanent,2017-07-01,9.4,Vikas Malhotra,Active,19500,anjali.malhotra@acmecorp.example
+EMP0024,Shreya Thakur,Female,1987-05-15,39,Human Resources,Senior HR Executive,L3,Mumbai,Permanent,2020-07-13,6.4,Arvind Menon,Active,57000,shreya.thakur@acmecorp.example
+EMP0025,Anjali Kulkarni,Female,1991-02-25,35,Customer Support,Support Trainee,L1,Kolkata,Permanent,2021-06-28,5.4,Tapan Ghosh,Active,20000,anjali.kulkarni@acmecorp.example
+EMP0026,Aditya Roy,Male,1986-02-11,40,Engineering,Software Trainee,L1,Kolkata,Contract,2018-06-30,8.4,Meenakshi Rao,Active,27500,aditya.roy@acmecorp.example
+EMP0027,Suresh Chopra,Male,1999-01-09,27,Operations,Operations Trainee,L1,Pune,Permanent,2023-07-02,3.4,Sandeep Joshi,Active,27500,suresh.chopra@acmecorp.example
+EMP0028,Rahul Naidu,Male,1999-05-05,27,Engineering,Software Engineer,L2,Mumbai,Permanent,2021-09-02,5.2,Meenakshi Rao,Active,42500,rahul.naidu@acmecorp.example
+EMP0029,Vidya Sen,Female,1995-10-12,31,Engineering,Software Trainee,L1,Bengaluru,Permanent,2020-05-18,6.5,Meenakshi Rao,Active,28500,vidya.sen@acmecorp.example
+EMP0030,Sanya Roy,Female,1988-07-11,38,Operations,Operations Executive,L2,Bengaluru,Permanent,2020-10-18,6.1,Sandeep Joshi,Active,47000,sanya.roy@acmecorp.example
+EMP0031,Sanya Jain,Female,1997-10-21,29,Engineering,Software Engineer,L2,Mumbai,Permanent,2020-10-06,6.1,Meenakshi Rao,Active,37000,sanya.jain@acmecorp.example
+EMP0032,Sanya Yadav,Female,1982-12-02,43,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2019-01-10,7.9,Anirban Sen,Active,19000,sanya.yadav@acmecorp.example
+EMP0033,Manish Dutta,Male,1975-10-01,51,Operations,Senior Operations Executive,L3,Chennai,Permanent,2016-03-19,10.7,Sandeep Joshi,On Leave,69000,manish.dutta@acmecorp.example
+EMP0034,Tanya Yadav,Female,1979-06-08,47,Marketing,Head of Marketing,L5,Kolkata,Permanent,2015-02-10,11.8,Pooja Khanna,Active,176000,tanya.yadav@acmecorp.example
+EMP0035,Debashis Sen,Male,1985-12-24,40,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2025-10-13,1.1,Sunita Kapoor,Active,72000,debashis.sen@acmecorp.example
+EMP0036,Siddharth Singh,Male,1986-02-01,40,Engineering,Software Engineer,L2,Bengaluru,Permanent,2014-12-22,11.9,Rahul Bhattacharya,Active,48500,siddharth.singh@acmecorp.example
+EMP0037,Suresh Shah,Male,1986-03-19,40,Customer Support,Senior Support Executive,L3,Mumbai,Contract,2013-09-18,13.2,Kiran Desai,Active,58000,suresh.shah@acmecorp.example
+EMP0038,Vidya Singh,Female,1985-06-16,41,Engineering,Software Engineer,L2,Mumbai,Permanent,2019-11-22,7,Rahul Bhattacharya,Active,47000,vidya.singh@acmecorp.example
+EMP0039,Sahil Sen,Male,1993-04-30,33,Operations,Senior Operations Executive,L3,Pune,Permanent,2014-05-06,12.6,Farah Siddiqui,Active,60500,sahil.sen@acmecorp.example
+EMP0040,Nisha Yadav,Female,2003-03-06,23,Human Resources,HR Manager,L4,Delhi,Permanent,2024-08-10,2.3,Arvind Menon,Active,83000,nisha.yadav@acmecorp.example
+EMP0041,Kavya Iyer,Female,1995-04-12,31,Engineering,Software Engineer,L2,Mumbai,Permanent,2023-06-06,3.5,Rahul Bhattacharya,Active,47000,kavya.iyer@acmecorp.example
+EMP0042,Pranav Banerjee,Male,1988-11-25,38,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2020-04-13,6.6,Rahul Bhattacharya,Active,61000,pranav.banerjee@acmecorp.example
+EMP0043,Vivek Shah,Male,1982-10-03,44,Marketing,Senior Marketing Executive,L3,Bengaluru,Permanent,2014-06-03,12.5,Pooja Khanna,Active,78000,vivek.shah@acmecorp.example
+EMP0044,Anita Mishra,Female,1988-09-11,38,Engineering,Software Trainee,L1,Delhi,Permanent,2021-07-18,5.4,Rahul Bhattacharya,Active,25000,anita.mishra@acmecorp.example
+EMP0045,Sunita Sinha,Female,1983-11-03,43,Sales,Sales Trainee,L1,Hyderabad,Permanent,2018-04-17,8.6,Sunita Kapoor,Active,28000,sunita.sinha@acmecorp.example
+EMP0046,Sneha Menon,Female,1991-07-27,35,Sales,Sales Trainee,L1,Bengaluru,Permanent,2019-05-03,7.6,Vikas Malhotra,Active,20000,sneha.menon@acmecorp.example
+EMP0047,Abhishek Dutta,Male,1989-05-12,37,Marketing,Senior Marketing Executive,L3,Hyderabad,Permanent,2023-06-24,3.4,Anirban Sen,Active,72500,abhishek.dutta@acmecorp.example
+EMP0048,Shreya Mishra,Female,1980-06-27,46,Engineering,Engineering Manager,L4,Kolkata,Permanent,2021-03-10,5.7,Rahul Bhattacharya,Active,95000,shreya.mishra@acmecorp.example
+EMP0049,Kavya Singh,Female,1975-02-06,51,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2015-10-29,11.1,Meenakshi Rao,Active,72500,kavya.singh@acmecorp.example
+EMP0050,Meera Banerjee,Female,1994-09-18,32,Finance,Accounts Trainee,L1,Hyderabad,Permanent,2025-09-18,1.2,Suresh Iyer,Active,26000,meera.banerjee@acmecorp.example
+EMP0051,Abhishek Jain,Male,1992-12-19,33,Engineering,Software Trainee,L1,Bengaluru,Permanent,2022-11-13,4,Meenakshi Rao,Active,26000,abhishek.jain@acmecorp.example
+EMP0052,Siddharth Chowdhury,Male,1980-12-31,45,Sales,Sales Manager,L4,Delhi,Permanent,2012-06-02,14.5,Vikas Malhotra,Active,84500,siddharth.chowdhury@acmecorp.example
+EMP0053,Nikhil Chatterjee,Male,1998-07-20,28,Sales,Sales Executive,L2,Kolkata,Permanent,2025-02-21,1.8,Sunita Kapoor,Active,35500,nikhil.chatterjee@acmecorp.example
+EMP0054,Riya Thakur,Female,2000-02-24,26,Operations,Senior Operations Executive,L3,Kolkata,Permanent,2023-10-17,3.1,Farah Siddiqui,Active,57500,riya.thakur@acmecorp.example
+EMP0055,Rekha Dutta,Female,1988-06-14,38,Finance,Accounts Trainee,L1,Pune,Permanent,2015-05-10,11.6,Rekha Agarwal,Active,20500,rekha.dutta@acmecorp.example
+EMP0056,Anjali Yadav,Female,2002-06-06,24,Customer Support,Support Trainee,L1,Kolkata,Probation,2026-08-17,0.3,Kiran Desai,Active,27500,anjali.yadav@acmecorp.example
+EMP0057,Kunal Kumar,Male,1978-04-24,48,Engineering,Engineering Manager,L4,Hyderabad,Permanent,2015-08-14,11.3,Meenakshi Rao,Active,112000,kunal.kumar@acmecorp.example
+EMP0058,Deepa Bhat,Female,1992-12-08,33,Engineering,Software Trainee,L1,Kolkata,Contract,2019-04-03,7.7,Rahul Bhattacharya,Active,27500,deepa.bhat@acmecorp.example
+EMP0059,Rekha Iyer,Female,1995-03-27,31,Operations,Operations Executive,L2,Bengaluru,Permanent,2024-01-28,2.8,Farah Siddiqui,Active,49000,rekha.iyer@acmecorp.example
+EMP0060,Karan Reddy,Male,1980-11-28,46,Engineering,Software Engineer,L2,Pune,Permanent,2018-08-20,8.3,Rahul Bhattacharya,Active,48500,karan.reddy@acmecorp.example
+EMP0061,Radhika Desai,Female,1991-02-02,35,Sales,Sales Executive,L2,Delhi,Contract,2020-04-13,6.6,Vikas Malhotra,Active,43500,radhika.desai@acmecorp.example
+EMP0062,Pranav Naidu,Male,1986-07-27,40,Customer Support,Support Trainee,L1,Kolkata,Permanent,2012-09-07,14.2,Tapan Ghosh,Active,21500,pranav.naidu@acmecorp.example
+EMP0063,Ishaan Agarwal,Male,1994-09-07,32,Engineering,Software Engineer,L2,Mumbai,Permanent,2021-12-28,4.9,Meenakshi Rao,Active,30500,ishaan.agarwal@acmecorp.example
+EMP0064,Anjali Nair,Female,1995-08-01,31,Engineering,Software Trainee,L1,Delhi,Permanent,2020-07-31,6.3,Rahul Bhattacharya,Active,19500,anjali.nair@acmecorp.example
+EMP0065,Shreya Chatterjee,Female,1981-07-08,45,Customer Support,Head of Support,L5,Chennai,Permanent,2015-06-02,11.5,Tapan Ghosh,On Notice,162500,shreya.chatterjee@acmecorp.example
+EMP0066,Ishita Ghosh,Female,1987-04-26,39,Sales,Senior Sales Executive,L3,Bengaluru,Permanent,2017-07-15,9.4,Sunita Kapoor,Active,51000,ishita.ghosh@acmecorp.example
+EMP0067,Karan Desai,Male,1987-08-14,39,Sales,Sales Manager,L4,Pune,Permanent,2023-02-23,3.8,Vikas Malhotra,Active,95500,karan.desai@acmecorp.example
+EMP0068,Soumya Sinha,Male,1988-03-21,38,Human Resources,HR Trainee,L1,Chennai,Permanent,2018-10-23,8.1,Nandini Bose,Active,22000,soumya.sinha@acmecorp.example
+EMP0069,Vikram Sinha,Male,1978-05-10,48,Engineering,Engineering Manager,L4,Hyderabad,Permanent,2014-09-11,12.2,Rahul Bhattacharya,On Notice,103000,vikram.sinha@acmecorp.example
+EMP0070,Varun Ghosh,Male,1985-11-01,41,Finance,Senior Accountant,L3,Delhi,Permanent,2018-12-08,8,Rekha Agarwal,Active,74500,varun.ghosh@acmecorp.example
+EMP0071,Sandeep Malhotra,Male,1985-01-20,41,Customer Support,Senior Support Executive,L3,Mumbai,Permanent,2016-06-26,10.4,Tapan Ghosh,Active,69500,sandeep.malhotra@acmecorp.example
+EMP0072,Tanya Reddy,Female,1990-04-04,36,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2015-06-01,11.5,Meenakshi Rao,Active,51000,tanya.reddy@acmecorp.example
+EMP0073,Kunal Agarwal,Male,1989-03-20,37,Human Resources,HR Executive,L2,Delhi,Permanent,2019-03-02,7.7,Arvind Menon,Active,48000,kunal.agarwal@acmecorp.example
+EMP0074,Arjun Pandey,Male,1982-04-29,44,Finance,Accounts Trainee,L1,Bengaluru,Permanent,2018-11-10,8.1,Suresh Iyer,Active,28500,arjun.pandey@acmecorp.example
+EMP0075,Pooja Gupta,Female,1997-09-28,29,Sales,Sales Executive,L2,Bengaluru,Probation,2026-09-10,0.2,Vikas Malhotra,On Notice,46000,pooja.gupta@acmecorp.example
+EMP0076,Siddharth Sen,Male,1995-04-27,31,Customer Support,Head of Support,L5,Hyderabad,Permanent,2021-04-28,5.6,Kiran Desai,On Notice,190500,siddharth.sen@acmecorp.example
+EMP0077,Rekha Rao,Female,1999-01-15,27,Marketing,Marketing Executive,L2,Hyderabad,Probation,2026-10-20,0.1,Anirban Sen,Active,41000,rekha.rao@acmecorp.example
+EMP0078,Aditya Ghosh,Male,1986-01-17,40,Customer Support,Support Executive,L2,Mumbai,Permanent,2025-01-02,1.9,Kiran Desai,Active,45500,aditya.ghosh@acmecorp.example
+EMP0079,Anjali Desai,Female,1974-08-04,52,Engineering,Director - Engineering,L5,Kolkata,Permanent,2015-06-15,11.5,Meenakshi Rao,Active,193000,anjali.desai@acmecorp.example
+EMP0080,Neha Ghosh,Female,1991-11-30,35,Operations,Operations Executive,L2,Hyderabad,Permanent,2017-07-24,9.4,Sandeep Joshi,On Notice,32000,neha.ghosh@acmecorp.example
+EMP0081,Suresh Yadav,Male,1997-07-23,29,Engineering,Software Engineer,L2,Kolkata,Permanent,2019-12-29,6.9,Meenakshi Rao,Active,30500,suresh.yadav@acmecorp.example
+EMP0082,Pooja Naidu,Female,1992-05-21,34,Operations,Operations Trainee,L1,Kolkata,Permanent,2013-11-23,13,Farah Siddiqui,Active,27500,pooja.naidu@acmecorp.example
+EMP0083,Debashis Joshi,Male,1982-05-16,44,Sales,Sales Manager,L4,Bengaluru,Permanent,2022-11-30,4,Sunita Kapoor,Active,82000,debashis.joshi@acmecorp.example
+EMP0084,Deepa Desai,Female,1993-09-04,33,Engineering,Software Engineer,L2,Delhi,Permanent,2019-01-22,7.9,Meenakshi Rao,Active,33000,deepa.desai@acmecorp.example
+EMP0085,Pooja Thakur,Female,1981-09-29,45,Finance,Finance Manager,L4,Kolkata,Permanent,2014-02-15,12.8,Suresh Iyer,Active,108000,pooja.thakur@acmecorp.example
+EMP0086,Vivek Joshi,Male,1994-08-08,32,Marketing,Marketing Trainee,L1,Delhi,Permanent,2025-06-24,1.4,Pooja Khanna,Active,22500,vivek.joshi@acmecorp.example
+EMP0087,Nikhil Bhat,Male,1999-10-05,27,Operations,Operations Executive,L2,Bengaluru,Permanent,2023-03-12,3.7,Sandeep Joshi,Active,33500,nikhil.bhat@acmecorp.example
+EMP0088,Vikram Pillai,Male,1996-07-13,30,Customer Support,Senior Support Executive,L3,Bengaluru,Permanent,2024-03-05,2.7,Tapan Ghosh,Active,52000,vikram.pillai@acmecorp.example
+EMP0089,Shreya Jain,Female,1994-02-10,32,Marketing,Marketing Executive,L2,Hyderabad,Probation,2026-11-08,0.1,Anirban Sen,Active,39500,shreya.jain@acmecorp.example
+EMP0090,Meera Reddy,Female,1984-11-29,42,Customer Support,Support Executive,L2,Pune,Permanent,2018-04-07,8.6,Tapan Ghosh,Active,36000,meera.reddy@acmecorp.example
+EMP0091,Pranav Desai,Male,1984-11-06,42,Human Resources,HR Executive,L2,Mumbai,Permanent,2022-05-02,4.6,Nandini Bose,On Notice,48500,pranav.desai@acmecorp.example
+EMP0092,Amit Thakur,Male,1979-04-08,47,Operations,Senior Operations Executive,L3,Hyderabad,Permanent,2016-11-27,10,Farah Siddiqui,Active,58000,amit.thakur@acmecorp.example
+EMP0093,Pallavi Dutta,Female,1989-02-22,37,Operations,Operations Manager,L4,Pune,Permanent,2014-12-11,12,Farah Siddiqui,Active,112500,pallavi.dutta@acmecorp.example
+EMP0094,Swati Rao,Female,1987-07-26,39,Customer Support,Support Trainee,L1,Hyderabad,Permanent,2023-08-06,3.3,Kiran Desai,Active,19000,swati.rao@acmecorp.example
+EMP0095,Varun Sen,Male,1988-08-22,38,Sales,Sales Trainee,L1,Mumbai,Permanent,2024-01-14,2.9,Vikas Malhotra,Active,24000,varun.sen@acmecorp.example
+EMP0096,Karan Mehta,Male,1990-09-16,36,Customer Support,Support Trainee,L1,Delhi,Probation,2026-07-16,0.4,Kiran Desai,Active,27500,karan.mehta@acmecorp.example
+EMP0097,Nikhil Yadav,Male,1996-11-06,30,Engineering,Software Engineer,L2,Bengaluru,Permanent,2020-11-30,6,Rahul Bhattacharya,On Notice,31500,nikhil.yadav@acmecorp.example
+EMP0098,Gaurav Agarwal,Male,1999-12-14,26,Engineering,Software Trainee,L1,Kolkata,Permanent,2022-09-04,4.2,Meenakshi Rao,Active,25500,gaurav.agarwal@acmecorp.example
+EMP0099,Meera Bose,Female,1988-11-13,38,Human Resources,HR Manager,L4,Kolkata,Permanent,2025-02-28,1.8,Arvind Menon,Active,95500,meera.bose@acmecorp.example
+EMP0100,Sunita Rao,Female,2000-04-05,26,Customer Support,Support Manager,L4,Bengaluru,Permanent,2023-02-25,3.8,Tapan Ghosh,Active,105000,sunita.rao@acmecorp.example
+EMP0101,Manish Sen,Male,1996-02-25,30,Operations,Operations Executive,L2,Pune,Permanent,2021-08-27,5.3,Farah Siddiqui,Active,44000,manish.sen@acmecorp.example
+EMP0102,Ishita Bose,Female,1985-08-31,41,Finance,Senior Accountant,L3,Kolkata,Contract,2021-01-06,5.9,Rekha Agarwal,Active,61000,ishita.bose@acmecorp.example
+EMP0103,Ananya Joshi,Female,1988-10-01,38,Customer Support,Support Executive,L2,Mumbai,Permanent,2024-12-17,2,Tapan Ghosh,Active,38500,ananya.joshi@acmecorp.example
+EMP0104,Sandeep Pillai,Male,1998-11-24,28,Customer Support,Support Executive,L2,Kolkata,Permanent,2025-01-31,1.8,Kiran Desai,Active,44000,sandeep.pillai@acmecorp.example
+EMP0105,Aanya Naidu,Female,1993-03-14,33,Sales,Sales Trainee,L1,Hyderabad,Permanent,2014-12-17,12,Vikas Malhotra,Active,18000,aanya.naidu@acmecorp.example
+EMP0106,Lakshmi Kumar,Female,1990-04-14,36,Engineering,Software Engineer,L2,Pune,Permanent,2014-10-18,12.1,Meenakshi Rao,On Notice,35000,lakshmi.kumar@acmecorp.example
+EMP0107,Priya Joshi,Female,1980-10-20,46,Engineering,Software Trainee,L1,Kolkata,Permanent,2017-03-09,9.7,Meenakshi Rao,Active,20500,priya.joshi@acmecorp.example
+EMP0108,Sneha Thakur,Female,1982-08-20,44,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2019-04-26,7.6,Vikas Malhotra,Active,77500,sneha.thakur@acmecorp.example
+EMP0109,Radhika Yadav,Female,1988-06-25,38,Marketing,Marketing Trainee,L1,Chennai,Permanent,2017-03-29,9.7,Pooja Khanna,Active,28500,radhika.yadav@acmecorp.example
+EMP0110,Debashis Mukherjee,Male,1981-07-09,45,Finance,Accounts Trainee,L1,Mumbai,Permanent,2012-11-11,14.1,Suresh Iyer,Active,22000,debashis.mukherjee@acmecorp.example
+EMP0111,Radhika Joshi,Female,1989-07-26,37,Engineering,Software Trainee,L1,Bengaluru,Permanent,2019-10-29,7.1,Rahul Bhattacharya,Active,19500,radhika.joshi@acmecorp.example
+EMP0112,Sanya Mukherjee,Female,1988-03-16,38,Human Resources,HR Head,L5,Mumbai,Permanent,2012-12-17,14,Arvind Menon,Active,192500,sanya.mukherjee@acmecorp.example
+EMP0113,Shreya Roy,Female,1998-02-03,28,Engineering,Software Trainee,L1,Delhi,Permanent,2025-01-27,1.8,Meenakshi Rao,Active,21500,shreya.roy@acmecorp.example
+EMP0114,Tanvi Chopra,Female,1977-02-24,49,Engineering,Engineering Manager,L4,Mumbai,Permanent,2014-10-22,12.1,Rahul Bhattacharya,Active,120500,tanvi.chopra@acmecorp.example
+EMP0115,Ishaan Malhotra,Male,1991-07-23,35,Finance,Senior Accountant,L3,Pune,Permanent,2019-06-18,7.5,Suresh Iyer,Active,65000,ishaan.malhotra@acmecorp.example
+EMP0116,Manish Banerjee,Male,1976-04-16,50,Sales,Regional Sales Head,L5,Bengaluru,Permanent,2017-08-27,9.3,Vikas Malhotra,Active,190500,manish.banerjee@acmecorp.example
+EMP0117,Deepa Pillai,Female,1991-08-31,35,Human Resources,HR Manager,L4,Kolkata,Permanent,2017-02-08,9.8,Arvind Menon,Active,128500,deepa.pillai@acmecorp.example
+EMP0118,Nisha Mehta,Female,1988-01-13,38,Operations,Operations Manager,L4,Hyderabad,Permanent,2021-11-01,5.1,Farah Siddiqui,Active,104500,nisha.mehta@acmecorp.example
+EMP0119,Tanya Kapoor,Female,1988-05-05,38,Operations,Senior Operations Executive,L3,Bengaluru,Permanent,2026-02-27,0.8,Sandeep Joshi,Active,60500,tanya.kapoor@acmecorp.example
+EMP0120,Aarav Chopra,Male,1991-07-28,35,Human Resources,HR Executive,L2,Pune,Probation,2026-07-10,0.4,Arvind Menon,Active,38500,aarav.chopra@acmecorp.example
+EMP0121,Ananya Desai,Female,1994-06-06,32,Operations,Head of Operations,L5,Chennai,Permanent,2016-04-24,10.6,Sandeep Joshi,Active,155500,ananya.desai@acmecorp.example
+EMP0122,Divya Jain,Female,1990-04-26,36,Customer Support,Senior Support Executive,L3,Kolkata,Permanent,2014-07-04,12.4,Tapan Ghosh,Active,57000,divya.jain@acmecorp.example
+EMP0123,Amit Banerjee,Male,1981-10-28,45,Operations,Operations Executive,L2,Pune,Permanent,2019-05-16,7.5,Sandeep Joshi,Active,50000,amit.banerjee@acmecorp.example
+EMP0124,Lakshmi Chatterjee,Female,1989-09-17,37,Marketing,Marketing Trainee,L1,Hyderabad,Permanent,2013-12-21,12.9,Anirban Sen,Active,19000,lakshmi.chatterjee@acmecorp.example
+EMP0125,Nisha Menon,Female,1990-05-17,36,Marketing,Marketing Executive,L2,Kolkata,Permanent,2020-10-18,6.1,Anirban Sen,Active,45000,nisha.menon@acmecorp.example
+EMP0126,Sandeep Reddy,Male,1975-01-04,51,Operations,Senior Operations Executive,L3,Pune,Permanent,2015-08-30,11.3,Farah Siddiqui,Active,55000,sandeep.reddy@acmecorp.example
+EMP0127,Divya Pillai,Female,1983-11-12,43,Finance,Accounts Trainee,L1,Hyderabad,Permanent,2018-05-16,8.5,Suresh Iyer,Active,22500,divya.pillai@acmecorp.example
+EMP0128,Ayaan Patel,Male,1983-10-16,43,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2015-07-21,11.4,Meenakshi Rao,On Leave,78500,ayaan.patel@acmecorp.example
+EMP0129,Amit Agarwal,Male,1986-07-14,40,Human Resources,Senior HR Executive,L3,Delhi,Permanent,2012-09-10,14.2,Arvind Menon,Active,52000,amit.agarwal@acmecorp.example
+EMP0130,Meera Rao,Female,1984-09-10,42,Engineering,Software Engineer,L2,Bengaluru,Permanent,2016-02-20,10.8,Rahul Bhattacharya,Active,39000,meera.rao@acmecorp.example
+EMP0131,Kavya Ghosh,Female,1986-03-08,40,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2014-03-27,12.7,Meenakshi Rao,Active,67500,kavya.ghosh@acmecorp.example
+EMP0132,Ayaan Saha,Male,1998-09-26,28,Engineering,Software Engineer,L2,Chennai,Probation,2026-06-27,0.4,Rahul Bhattacharya,Active,43500,ayaan.saha@acmecorp.example
+EMP0133,Neeraj Pandey,Male,1995-10-30,31,Engineering,Software Engineer,L2,Delhi,Permanent,2024-04-16,2.6,Meenakshi Rao,Active,39000,neeraj.pandey@acmecorp.example
+EMP0134,Kunal Naidu,Male,1988-02-25,38,Human Resources,Senior HR Executive,L3,Bengaluru,Permanent,2022-06-14,4.5,Nandini Bose,Active,58000,kunal.naidu@acmecorp.example
+EMP0135,Amit Desai,Male,1991-04-04,35,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2016-09-27,10.2,Meenakshi Rao,Active,63000,amit.desai@acmecorp.example
+EMP0136,Sneha Sharma,Female,1984-10-18,42,Sales,Sales Executive,L2,Mumbai,Permanent,2014-04-12,12.6,Vikas Malhotra,Active,46000,sneha.sharma@acmecorp.example
+EMP0137,Aditya Joshi,Male,1999-04-12,27,Marketing,Marketing Executive,L2,Kolkata,Permanent,2020-10-04,6.2,Pooja Khanna,Active,34500,aditya.joshi@acmecorp.example
+EMP0138,Abhishek Joshi,Male,1976-02-27,50,Sales,Senior Sales Executive,L3,Bengaluru,Permanent,2015-06-14,11.5,Vikas Malhotra,Active,80000,abhishek.joshi@acmecorp.example
+EMP0139,Sanya Chatterjee,Female,1990-06-02,36,Sales,Sales Trainee,L1,Bengaluru,Permanent,2026-05-23,0.5,Vikas Malhotra,On Notice,30000,sanya.chatterjee@acmecorp.example
+EMP0140,Radhika Pillai,Female,1982-12-03,43,Customer Support,Support Manager,L4,Delhi,Permanent,2014-12-08,12,Kiran Desai,On Notice,87000,radhika.pillai@acmecorp.example
+EMP0141,Sneha Shah,Female,1991-01-23,35,Sales,Sales Trainee,L1,Mumbai,Permanent,2017-12-14,9,Vikas Malhotra,Active,22000,sneha.shah@acmecorp.example
+EMP0142,Neha Mishra,Female,1991-06-19,35,Sales,Sales Trainee,L1,Mumbai,Permanent,2021-12-11,5,Sunita Kapoor,Active,27500,neha.mishra@acmecorp.example
+EMP0143,Vikram Sen,Male,1986-07-07,40,Customer Support,Support Trainee,L1,Delhi,Permanent,2016-05-29,10.5,Kiran Desai,Active,19000,vikram.sen@acmecorp.example
+EMP0144,Deepa Gupta,Female,1987-05-18,39,Engineering,Software Trainee,L1,Mumbai,Permanent,2014-05-18,12.5,Rahul Bhattacharya,On Notice,28000,deepa.gupta@acmecorp.example
+EMP0145,Ishaan Chowdhury,Male,1999-10-28,27,Sales,Sales Executive,L2,Delhi,Permanent,2024-06-11,2.5,Sunita Kapoor,On Notice,42000,ishaan.chowdhury@acmecorp.example
+EMP0146,Varun Banerjee,Male,1973-12-23,52,Engineering,Software Engineer,L2,Pune,Permanent,2012-04-27,14.6,Meenakshi Rao,Active,41000,varun.banerjee@acmecorp.example
+EMP0147,Dev Kulkarni,Male,1999-02-11,27,Finance,Accounts Trainee,L1,Delhi,Permanent,2022-02-13,4.8,Rekha Agarwal,Active,27500,dev.kulkarni@acmecorp.example
+EMP0148,Pooja Kapoor,Female,1984-02-08,42,Engineering,Software Engineer,L2,Bengaluru,Permanent,2013-05-19,13.5,Rahul Bhattacharya,Active,37000,pooja.kapoor@acmecorp.example
+EMP0149,Harsh Yadav,Male,1995-04-11,31,Human Resources,HR Head,L5,Delhi,Permanent,2020-12-21,5.9,Arvind Menon,Active,165000,harsh.yadav@acmecorp.example
+EMP0150,Ananya Agarwal,Female,1989-12-17,36,Customer Support,Support Trainee,L1,Kolkata,Permanent,2023-08-26,3.3,Kiran Desai,Active,19500,ananya.agarwal@acmecorp.example
+EMP0151,Swati Patel,Female,1984-01-25,42,Marketing,Marketing Trainee,L1,Bengaluru,Permanent,2020-08-24,6.3,Anirban Sen,Active,24000,swati.patel@acmecorp.example
+EMP0152,Deepa Das,Female,1997-04-09,29,Finance,Accounts Trainee,L1,Hyderabad,Permanent,2018-06-30,8.4,Rekha Agarwal,Active,18500,deepa.das@acmecorp.example
+EMP0153,Gaurav Pandey,Male,1993-12-24,32,Sales,Sales Trainee,L1,Pune,Permanent,2016-12-11,10,Sunita Kapoor,Active,19500,gaurav.pandey@acmecorp.example
+EMP0154,Zoya Banerjee,Female,2003-06-02,23,Marketing,Marketing Trainee,L1,Kolkata,Probation,2026-07-03,0.4,Anirban Sen,On Notice,18000,zoya.banerjee@acmecorp.example
+EMP0155,Divya Roy,Female,1989-08-06,37,Sales,Sales Executive,L2,Hyderabad,Permanent,2017-03-14,9.7,Vikas Malhotra,Active,31500,divya.roy@acmecorp.example
+EMP0156,Manish Mishra,Male,1990-12-03,35,Sales,Sales Executive,L2,Hyderabad,Permanent,2024-06-14,2.5,Sunita Kapoor,Active,33500,manish.mishra@acmecorp.example
+EMP0157,Ayaan Malhotra,Male,1991-04-22,35,Operations,Operations Trainee,L1,Delhi,Permanent,2012-11-21,14,Farah Siddiqui,On Leave,20000,ayaan.malhotra@acmecorp.example
+EMP0158,Rajesh Mishra,Male,1977-06-11,49,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2014-12-26,11.9,Meenakshi Rao,Active,75000,rajesh.mishra@acmecorp.example
+EMP0159,Varun Pillai,Male,2000-05-26,26,Sales,Sales Trainee,L1,Bengaluru,Permanent,2023-02-28,3.8,Vikas Malhotra,Active,25500,varun.pillai@acmecorp.example
+EMP0160,Yash Pillai,Male,2003-02-27,23,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2026-02-06,0.8,Anirban Sen,Active,21500,yash.pillai@acmecorp.example
+EMP0161,Sunita Reddy,Female,1988-04-29,38,Sales,Sales Executive,L2,Bengaluru,Permanent,2025-12-14,1,Sunita Kapoor,Active,39000,sunita.reddy@acmecorp.example
+EMP0162,Sanya Iyer,Female,1995-06-12,31,Operations,Operations Trainee,L1,Mumbai,Permanent,2017-09-05,9.2,Sandeep Joshi,Active,18500,sanya.iyer@acmecorp.example
+EMP0163,Vivek Reddy,Male,1985-03-13,41,Engineering,Software Trainee,L1,Kolkata,Permanent,2012-08-10,14.3,Rahul Bhattacharya,Active,26000,vivek.reddy@acmecorp.example
+EMP0164,Debashis Pandey,Male,1982-10-11,44,Marketing,Marketing Executive,L2,Hyderabad,Permanent,2012-05-16,14.5,Pooja Khanna,Active,38000,debashis.pandey@acmecorp.example
+EMP0165,Aditya Jain,Male,1986-03-14,40,Customer Support,Support Trainee,L1,Delhi,Permanent,2017-11-13,9,Kiran Desai,Active,24000,aditya.jain@acmecorp.example
+EMP0166,Manish Gupta,Male,1991-07-31,35,Finance,Finance Manager,L4,Mumbai,Permanent,2013-12-20,12.9,Suresh Iyer,Active,100500,manish.gupta@acmecorp.example
+EMP0167,Anil Mukherjee,Male,1989-11-09,37,Engineering,Software Engineer,L2,Mumbai,Permanent,2020-04-04,6.7,Rahul Bhattacharya,Active,34000,anil.mukherjee@acmecorp.example
+EMP0168,Sunita Malhotra,Female,1980-03-13,46,Finance,Senior Accountant,L3,Bengaluru,Permanent,2013-11-14,13,Rekha Agarwal,Active,65500,sunita.malhotra@acmecorp.example
+EMP0169,Vivek Bhat,Male,1991-02-19,35,Sales,Sales Trainee,L1,Kolkata,Contract,2017-03-18,9.7,Vikas Malhotra,Active,25500,vivek.bhat@acmecorp.example
+EMP0170,Swati Sinha,Female,2002-10-01,24,Engineering,Software Engineer,L2,Delhi,Probation,2026-09-03,0.2,Rahul Bhattacharya,Active,49500,swati.sinha@acmecorp.example
+EMP0171,Vidya Gupta,Female,1980-12-12,45,Marketing,Head of Marketing,L5,Hyderabad,Permanent,2020-06-27,6.4,Pooja Khanna,Active,184500,vidya.gupta@acmecorp.example
+EMP0172,Manish Thakur,Male,1986-02-06,40,Sales,Sales Trainee,L1,Delhi,Permanent,2014-08-13,12.3,Sunita Kapoor,Active,18500,manish.thakur@acmecorp.example
+EMP0173,Yash Dutta,Male,1986-09-25,40,Sales,Senior Sales Executive,L3,Delhi,Permanent,2018-10-12,8.1,Sunita Kapoor,On Leave,60000,yash.dutta@acmecorp.example
+EMP0174,Yash Agarwal,Male,1986-09-22,40,Finance,Accounts Trainee,L1,Hyderabad,Permanent,2018-02-23,8.8,Suresh Iyer,Active,21000,yash.agarwal@acmecorp.example
+EMP0175,Soumya Sharma,Male,1990-01-02,36,Engineering,Software Engineer,L2,Mumbai,Permanent,2016-01-12,10.9,Meenakshi Rao,Active,39500,soumya.sharma@acmecorp.example
+EMP0176,Rohan Rao,Male,1983-02-25,43,Finance,Accounts Executive,L2,Delhi,Permanent,2014-09-04,12.2,Rekha Agarwal,Active,43000,rohan.rao@acmecorp.example
+EMP0177,Yash Shah,Male,1989-03-22,37,Finance,Senior Accountant,L3,Hyderabad,Contract,2013-01-31,13.8,Suresh Iyer,On Notice,75000,yash.shah@acmecorp.example
+EMP0178,Soumya Agarwal,Male,1995-11-14,31,Marketing,Marketing Trainee,L1,Hyderabad,Permanent,2019-09-30,7.2,Anirban Sen,Active,20000,soumya.agarwal@acmecorp.example
+EMP0179,Madhuri Joshi,Female,2001-02-08,25,Engineering,Software Trainee,L1,Pune,Probation,2026-11-09,0.1,Rahul Bhattacharya,Active,22000,madhuri.joshi@acmecorp.example
+EMP0180,Manish Kapoor,Male,1985-11-13,41,Sales,Sales Executive,L2,Mumbai,Permanent,2015-01-01,11.9,Sunita Kapoor,On Notice,48000,manish.kapoor@acmecorp.example
+EMP0181,Ayaan Desai,Male,1997-06-29,29,Engineering,Software Engineer,L2,Mumbai,Probation,2026-09-21,0.2,Meenakshi Rao,Active,38500,ayaan.desai@acmecorp.example
+EMP0182,Tanya Jain,Female,1987-10-14,39,Engineering,Software Trainee,L1,Hyderabad,Permanent,2017-07-15,9.4,Meenakshi Rao,Active,24000,tanya.jain@acmecorp.example
+EMP0183,Aarav Shah,Male,1997-11-22,29,Human Resources,HR Trainee,L1,Delhi,Permanent,2026-05-29,0.5,Arvind Menon,Active,19500,aarav.shah@acmecorp.example
+EMP0184,Swati Chopra,Female,1978-10-06,48,Customer Support,Support Trainee,L1,Delhi,Contract,2013-02-06,13.8,Tapan Ghosh,Active,28000,swati.chopra@acmecorp.example
+EMP0185,Karan Ghosh,Male,1988-06-03,38,Customer Support,Support Executive,L2,Chennai,Contract,2020-05-15,6.5,Tapan Ghosh,Active,41500,karan.ghosh@acmecorp.example
+EMP0186,Madhuri Reddy,Female,2002-10-08,24,Engineering,Software Trainee,L1,Kolkata,Probation,2026-11-12,0,Meenakshi Rao,Active,21500,madhuri.reddy@acmecorp.example
+EMP0187,Rahul Reddy,Male,1996-07-22,30,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2026-04-05,0.7,Rahul Bhattacharya,Active,56000,rahul.reddy@acmecorp.example
+EMP0188,Anil Reddy,Male,1989-10-15,37,Engineering,Software Trainee,L1,Delhi,Permanent,2015-11-24,11,Rahul Bhattacharya,Active,29500,anil.reddy@acmecorp.example
+EMP0189,Swati Shah,Female,1978-04-24,48,Sales,Sales Executive,L2,Kolkata,Permanent,2013-07-30,13.3,Sunita Kapoor,Active,48500,swati.shah@acmecorp.example
+EMP0190,Ishaan Mishra,Male,1989-12-31,36,Sales,Sales Trainee,L1,Kolkata,Contract,2016-04-27,10.6,Vikas Malhotra,Active,20000,ishaan.mishra@acmecorp.example
+EMP0191,Deepa Sinha,Female,1999-10-30,27,Finance,Accounts Trainee,L1,Bengaluru,Contract,2021-04-04,5.7,Rekha Agarwal,Active,18000,deepa.sinha@acmecorp.example
+EMP0192,Anita Das,Female,1999-05-20,27,Operations,Operations Trainee,L1,Bengaluru,Contract,2022-11-19,4,Farah Siddiqui,Active,19500,anita.das@acmecorp.example
+EMP0193,Neha Nair,Female,1981-12-01,44,Marketing,Marketing Trainee,L1,Pune,Permanent,2017-02-16,9.8,Pooja Khanna,Active,25500,neha.nair@acmecorp.example
+EMP0194,Sahil Malhotra,Male,1988-09-24,38,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2021-07-01,5.4,Sunita Kapoor,Active,70500,sahil.malhotra@acmecorp.example
+EMP0195,Yash Sharma,Male,1977-02-12,49,Marketing,Head of Marketing,L5,Bengaluru,Permanent,2021-12-26,4.9,Pooja Khanna,Active,157500,yash.sharma@acmecorp.example
+EMP0196,Riya Dutta,Female,1986-07-03,40,Marketing,Marketing Executive,L2,Mumbai,Permanent,2015-11-26,11,Anirban Sen,Active,38000,riya.dutta@acmecorp.example
+EMP0197,Abhishek Gupta,Male,1986-04-27,40,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2012-11-06,14.1,Vikas Malhotra,Active,72000,abhishek.gupta@acmecorp.example
+EMP0198,Sandeep Naidu,Male,1995-11-25,31,Operations,Operations Executive,L2,Kolkata,Probation,2026-08-29,0.3,Sandeep Joshi,Active,32500,sandeep.naidu@acmecorp.example
+EMP0199,Anita Yadav,Female,1992-01-08,34,Finance,Finance Manager,L4,Hyderabad,Permanent,2015-03-08,11.7,Suresh Iyer,Active,87000,anita.yadav@acmecorp.example
+EMP0200,Pooja Chatterjee,Female,1993-06-21,33,Engineering,Software Trainee,L1,Bengaluru,Permanent,2021-03-07,5.7,Meenakshi Rao,Active,25500,pooja.chatterjee@acmecorp.example
+EMP0201,Ayaan Chowdhury,Male,1990-06-09,36,Sales,Sales Executive,L2,Chennai,Permanent,2014-10-31,12.1,Vikas Malhotra,Active,46000,ayaan.chowdhury@acmecorp.example
+EMP0202,Ishita Patel,Female,1997-05-20,29,Engineering,Software Trainee,L1,Mumbai,Permanent,2022-01-14,4.9,Rahul Bhattacharya,Active,21500,ishita.patel@acmecorp.example
+EMP0203,Pooja Ghosh,Female,1996-10-04,30,Operations,Operations Trainee,L1,Kolkata,Permanent,2023-11-17,3,Farah Siddiqui,Active,20500,pooja.ghosh@acmecorp.example
+EMP0204,Sandeep Jain,Male,1981-11-30,44,Finance,Senior Accountant,L3,Hyderabad,Permanent,2013-05-25,13.5,Suresh Iyer,Active,54000,sandeep.jain@acmecorp.example
+EMP0205,Dev Yadav,Male,1975-03-26,51,Finance,Senior Accountant,L3,Bengaluru,Permanent,2014-12-27,11.9,Rekha Agarwal,Active,77000,dev.yadav@acmecorp.example
+EMP0206,Lakshmi Ghosh,Female,1992-09-24,34,Engineering,Software Engineer,L2,Hyderabad,Permanent,2026-04-09,0.6,Rahul Bhattacharya,Active,47500,lakshmi.ghosh@acmecorp.example
+EMP0207,Vikram Kapoor,Male,1993-11-29,33,Customer Support,Senior Support Executive,L3,Bengaluru,Permanent,2017-02-01,9.8,Tapan Ghosh,Active,62000,vikram.kapoor@acmecorp.example
+EMP0208,Priya Ghosh,Female,2001-06-01,25,Sales,Sales Manager,L4,Pune,Permanent,2023-12-24,2.9,Vikas Malhotra,Active,122000,priya.ghosh@acmecorp.example
+EMP0209,Harsh Naidu,Male,1985-05-27,41,Human Resources,HR Trainee,L1,Delhi,Permanent,2016-03-12,10.7,Arvind Menon,Active,27500,harsh.naidu@acmecorp.example
+EMP0210,Meera Kapoor,Female,1990-11-11,36,Sales,Sales Executive,L2,Chennai,Permanent,2017-01-07,9.9,Sunita Kapoor,Active,40000,meera.kapoor@acmecorp.example
+EMP0211,Aanya Shah,Female,1982-10-05,44,Engineering,Software Engineer,L2,Kolkata,Permanent,2016-11-16,10,Meenakshi Rao,Active,36000,aanya.shah@acmecorp.example
+EMP0212,Vikram Iyer,Male,1993-11-05,33,Customer Support,Support Trainee,L1,Kolkata,Permanent,2015-05-18,11.5,Tapan Ghosh,Active,20000,vikram.iyer@acmecorp.example
+EMP0213,Vikram Bhat,Male,1981-10-20,45,Engineering,Software Engineer,L2,Bengaluru,Permanent,2018-07-02,8.4,Meenakshi Rao,Active,38000,vikram.bhat@acmecorp.example
+EMP0214,Dev Banerjee,Male,1997-04-27,29,Human Resources,HR Executive,L2,Mumbai,Probation,2026-08-11,0.3,Nandini Bose,Active,31000,dev.banerjee@acmecorp.example
+EMP0215,Abhishek Roy,Male,1990-03-08,36,Operations,Operations Executive,L2,Mumbai,Permanent,2025-10-12,1.1,Farah Siddiqui,Active,32000,abhishek.roy@acmecorp.example
+EMP0216,Aanya Mishra,Female,1987-03-17,39,Sales,Sales Trainee,L1,Bengaluru,Permanent,2019-07-08,7.4,Vikas Malhotra,Active,24500,aanya.mishra@acmecorp.example
+EMP0217,Rohan Chatterjee,Male,1996-02-08,30,Engineering,Engineering Manager,L4,Kolkata,Permanent,2026-02-16,0.8,Rahul Bhattacharya,Active,82000,rohan.chatterjee@acmecorp.example
+EMP0218,Radhika Saha,Female,1990-01-14,36,Sales,Sales Executive,L2,Bengaluru,Probation,2026-06-07,0.5,Sunita Kapoor,Active,40500,radhika.saha@acmecorp.example
+EMP0219,Vikram Naidu,Male,1986-09-21,40,Operations,Operations Trainee,L1,Mumbai,Permanent,2013-10-11,13.1,Sandeep Joshi,Active,24500,vikram.naidu@acmecorp.example
+EMP0220,Neha Jain,Female,1978-09-30,48,Marketing,Marketing Manager,L4,Hyderabad,Permanent,2020-03-22,6.7,Anirban Sen,Active,110500,neha.jain@acmecorp.example
+EMP0221,Deepa Mehta,Female,1981-07-14,45,Finance,Accounts Executive,L2,Delhi,Permanent,2015-02-11,11.8,Rekha Agarwal,Active,31500,deepa.mehta@acmecorp.example
+EMP0222,Ishaan Das,Male,1984-09-15,42,Customer Support,Support Trainee,L1,Kolkata,Permanent,2017-08-08,9.3,Kiran Desai,Active,20500,ishaan.das@acmecorp.example
+EMP0223,Isha Desai,Female,1979-03-20,47,Sales,Sales Trainee,L1,Pune,Contract,2013-12-18,13,Sunita Kapoor,Active,24500,isha.desai@acmecorp.example
+EMP0224,Suresh Joshi,Male,1976-12-21,49,Sales,Sales Trainee,L1,Hyderabad,Permanent,2012-02-09,14.8,Vikas Malhotra,Active,25500,suresh.joshi@acmecorp.example
+EMP0225,Gaurav Mehta,Male,1989-11-12,37,Engineering,Software Engineer,L2,Hyderabad,Permanent,2021-01-28,5.8,Rahul Bhattacharya,Active,48500,gaurav.mehta@acmecorp.example
+EMP0226,Ananya Das,Female,1975-07-12,51,Marketing,Marketing Manager,L4,Kolkata,Permanent,2014-12-09,12,Pooja Khanna,Active,108000,ananya.das@acmecorp.example
+EMP0227,Siddharth Chopra,Male,1994-02-03,32,Customer Support,Support Trainee,L1,Mumbai,Permanent,2023-12-12,3,Kiran Desai,Active,23000,siddharth.chopra@acmecorp.example
+EMP0228,Aditya Patel,Male,1992-02-01,34,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2019-08-24,7.3,Rahul Bhattacharya,Active,62000,aditya.patel@acmecorp.example
+EMP0229,Radhika Agarwal,Female,1995-08-20,31,Sales,Sales Executive,L2,Bengaluru,Permanent,2018-12-23,7.9,Vikas Malhotra,Active,39500,radhika.agarwal@acmecorp.example
+EMP0230,Soumya Singh,Male,1989-05-18,37,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2014-02-12,12.8,Meenakshi Rao,Active,65500,soumya.singh@acmecorp.example
+EMP0231,Lakshmi Mishra,Female,1979-05-19,47,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2017-12-29,8.9,Rahul Bhattacharya,On Notice,61500,lakshmi.mishra@acmecorp.example
+EMP0232,Amit Jain,Male,1997-08-29,29,Engineering,Software Engineer,L2,Bengaluru,Permanent,2024-02-03,2.8,Meenakshi Rao,Active,47500,amit.jain@acmecorp.example
+EMP0233,Aanya Iyer,Female,1996-04-19,30,Customer Support,Senior Support Executive,L3,Bengaluru,Permanent,2022-10-02,4.2,Tapan Ghosh,Active,65000,aanya.iyer@acmecorp.example
+EMP0234,Soumya Chopra,Male,1990-02-17,36,Customer Support,Senior Support Executive,L3,Delhi,Permanent,2020-10-04,6.2,Kiran Desai,Active,79500,soumya.chopra@acmecorp.example
+EMP0235,Riya Roy,Female,1984-09-24,42,Engineering,Senior Software Engineer,L3,Bengaluru,Contract,2016-05-10,10.6,Meenakshi Rao,Active,53000,riya.roy@acmecorp.example
+EMP0236,Meera Chatterjee,Female,1971-12-05,54,Operations,Operations Manager,L4,Chennai,Permanent,2013-05-06,13.6,Sandeep Joshi,Active,95000,meera.chatterjee@acmecorp.example
+EMP0237,Arjun Mehta,Male,1987-01-29,39,Marketing,Senior Marketing Executive,L3,Delhi,Permanent,2019-02-19,7.8,Pooja Khanna,On Notice,51500,arjun.mehta@acmecorp.example
+EMP0238,Nisha Pillai,Female,2000-09-29,26,Engineering,Software Trainee,L1,Kolkata,Contract,2022-02-02,4.8,Rahul Bhattacharya,On Notice,18500,nisha.pillai@acmecorp.example
+EMP0239,Vikram Thakur,Male,1999-01-09,27,Customer Support,Support Trainee,L1,Mumbai,Probation,2026-10-30,0.1,Tapan Ghosh,Active,18500,vikram.thakur@acmecorp.example
+EMP0240,Karan Bose,Male,1990-08-17,36,Operations,Operations Executive,L2,Mumbai,Permanent,2021-12-04,5,Sandeep Joshi,Active,31000,karan.bose@acmecorp.example
+EMP0241,Meera Verma,Female,1984-07-09,42,Engineering,Software Trainee,L1,Bengaluru,Permanent,2019-10-07,7.1,Meenakshi Rao,Active,18500,meera.verma@acmecorp.example
+EMP0242,Arjun Bose,Male,1992-08-15,34,Engineering,Engineering Manager,L4,Delhi,Permanent,2015-12-26,10.9,Rahul Bhattacharya,Active,98000,arjun.bose@acmecorp.example
+EMP0243,Priya Dutta,Female,1986-03-09,40,Sales,Sales Trainee,L1,Chennai,Permanent,2018-07-10,8.4,Sunita Kapoor,Active,22500,priya.dutta@acmecorp.example
+EMP0244,Vidya Mishra,Female,1989-12-28,36,Human Resources,HR Trainee,L1,Delhi,Permanent,2023-07-29,3.3,Arvind Menon,Active,28500,vidya.mishra@acmecorp.example
+EMP0245,Sandeep Bhat,Male,1976-12-28,49,Operations,Operations Executive,L2,Bengaluru,Permanent,2012-04-26,14.6,Sandeep Joshi,Active,36000,sandeep.bhat@acmecorp.example
+EMP0246,Ishita Jain,Female,1987-12-26,38,Operations,Senior Operations Executive,L3,Mumbai,Permanent,2018-06-21,8.4,Farah Siddiqui,Active,70000,ishita.jain@acmecorp.example
+EMP0247,Ishaan Thakur,Male,1998-10-06,28,Sales,Sales Manager,L4,Delhi,Permanent,2025-09-06,1.2,Vikas Malhotra,Active,82500,ishaan.thakur@acmecorp.example
+EMP0248,Divya Nair,Female,1997-07-11,29,Engineering,Senior Software Engineer,L3,Delhi,Permanent,2023-10-01,3.2,Meenakshi Rao,Active,71500,divya.nair@acmecorp.example
+EMP0249,Anjali Agarwal,Female,1999-05-13,27,Marketing,Senior Marketing Executive,L3,Delhi,Permanent,2025-02-24,1.8,Anirban Sen,Active,61500,anjali.agarwal@acmecorp.example
+EMP0250,Nikhil Reddy,Male,1988-09-29,38,Marketing,Marketing Executive,L2,Bengaluru,Permanent,2025-07-03,1.4,Pooja Khanna,Active,39500,nikhil.reddy@acmecorp.example
+EMP0251,Yash Bhat,Male,1988-04-04,38,Marketing,Marketing Executive,L2,Delhi,Permanent,2014-01-10,12.9,Anirban Sen,Active,38000,yash.bhat@acmecorp.example
+EMP0252,Nisha Singh,Female,1989-09-27,37,Engineering,Software Engineer,L2,Kolkata,Permanent,2023-06-13,3.5,Meenakshi Rao,Active,47000,nisha.singh@acmecorp.example
+EMP0253,Sanya Kumar,Female,1977-11-07,49,Human Resources,HR Executive,L2,Delhi,Permanent,2012-07-07,14.4,Arvind Menon,Active,30500,sanya.kumar@acmecorp.example
+EMP0254,Abhishek Kumar,Male,1994-09-07,32,Customer Support,Senior Support Executive,L3,Bengaluru,Permanent,2016-03-01,10.7,Kiran Desai,On Leave,62500,abhishek.kumar@acmecorp.example
+EMP0255,Amit Menon,Male,1979-08-15,47,Operations,Operations Manager,L4,Mumbai,Permanent,2015-04-24,11.6,Farah Siddiqui,Active,108500,amit.menon@acmecorp.example
+EMP0256,Isha Mukherjee,Female,1984-08-21,42,Engineering,Senior Software Engineer,L3,Delhi,Permanent,2016-06-16,10.5,Meenakshi Rao,Active,78000,isha.mukherjee@acmecorp.example
+EMP0257,Lakshmi Sen,Female,1977-09-16,49,Human Resources,HR Executive,L2,Chennai,Permanent,2016-05-16,10.5,Nandini Bose,Active,35500,lakshmi.sen@acmecorp.example
+EMP0258,Suresh Sen,Male,2002-01-19,24,Marketing,Marketing Executive,L2,Delhi,Permanent,2025-07-29,1.3,Anirban Sen,Active,42000,suresh.sen@acmecorp.example
+EMP0259,Gaurav Chowdhury,Male,1984-01-23,42,Customer Support,Support Manager,L4,Kolkata,Permanent,2024-12-30,1.9,Kiran Desai,Active,99500,gaurav.chowdhury@acmecorp.example
+EMP0260,Ananya Mishra,Female,1978-11-28,48,Sales,Sales Manager,L4,Bengaluru,Permanent,2012-05-29,14.5,Sunita Kapoor,Active,108500,ananya.mishra@acmecorp.example
+EMP0261,Arjun Pillai,Male,2000-02-14,26,Marketing,Marketing Trainee,L1,Bengaluru,Probation,2026-09-29,0.2,Pooja Khanna,Active,18000,arjun.pillai@acmecorp.example
+EMP0262,Riya Sen,Female,1983-07-05,43,Sales,Sales Executive,L2,Kolkata,Permanent,2019-07-07,7.4,Vikas Malhotra,Active,48500,riya.sen@acmecorp.example
+EMP0263,Varun Naidu,Male,1984-07-26,42,Engineering,Software Engineer,L2,Mumbai,Permanent,2013-09-03,13.2,Meenakshi Rao,Active,49500,varun.naidu@acmecorp.example
+EMP0264,Gaurav Sen,Male,1997-02-25,29,Sales,Sales Trainee,L1,Mumbai,Probation,2026-07-26,0.3,Sunita Kapoor,On Notice,19000,gaurav.sen@acmecorp.example
+EMP0265,Soumya Malhotra,Male,1988-02-09,38,Customer Support,Support Executive,L2,Hyderabad,Permanent,2015-05-10,11.6,Tapan Ghosh,Active,45000,soumya.malhotra@acmecorp.example
+EMP0266,Pranav Mehta,Male,1979-08-17,47,Engineering,Software Engineer,L2,Delhi,Permanent,2017-07-19,9.4,Rahul Bhattacharya,Active,41500,pranav.mehta@acmecorp.example
+EMP0267,Sahil Shah,Male,1975-08-30,51,Marketing,Head of Marketing,L5,Hyderabad,Permanent,2017-08-10,9.3,Anirban Sen,On Notice,217500,sahil.shah@acmecorp.example
+EMP0268,Sunita Iyer,Female,2002-09-02,24,Customer Support,Senior Support Executive,L3,Bengaluru,Contract,2026-04-27,0.6,Kiran Desai,Active,79500,sunita.iyer@acmecorp.example
+EMP0269,Rahul Das,Male,1993-03-14,33,Finance,Senior Accountant,L3,Bengaluru,Permanent,2023-04-02,3.7,Rekha Agarwal,Active,76000,rahul.das@acmecorp.example
+EMP0270,Sandeep Yadav,Male,1979-07-08,47,Finance,Accounts Executive,L2,Hyderabad,Permanent,2014-12-28,11.9,Suresh Iyer,Active,32500,sandeep.yadav@acmecorp.example
+EMP0271,Aanya Joshi,Female,1999-12-15,26,Finance,Accounts Trainee,L1,Kolkata,Permanent,2025-05-20,1.5,Rekha Agarwal,Active,21000,aanya.joshi@acmecorp.example
+EMP0272,Aditya Yadav,Male,1981-04-16,45,Finance,Finance Controller,L5,Kolkata,Permanent,2012-06-07,14.5,Suresh Iyer,Active,217500,aditya.yadav@acmecorp.example
+EMP0273,Rekha Thakur,Female,1986-02-09,40,Finance,Senior Accountant,L3,Kolkata,Permanent,2012-11-18,14,Rekha Agarwal,Active,62500,rekha.thakur@acmecorp.example
+EMP0274,Debashis Saha,Male,1996-11-21,30,Sales,Sales Trainee,L1,Hyderabad,Permanent,2021-08-24,5.3,Sunita Kapoor,Active,29500,debashis.saha@acmecorp.example
+EMP0275,Shreya Patel,Female,1987-05-05,39,Engineering,Engineering Manager,L4,Mumbai,Permanent,2015-02-15,11.8,Rahul Bhattacharya,Active,108500,shreya.patel@acmecorp.example
+EMP0276,Aanya Dutta,Female,1992-03-14,34,Marketing,Marketing Executive,L2,Pune,Permanent,2014-11-11,12.1,Anirban Sen,Active,43500,aanya.dutta@acmecorp.example
+EMP0277,Gaurav Chopra,Male,1991-04-06,35,Marketing,Marketing Trainee,L1,Delhi,Permanent,2021-11-18,5,Anirban Sen,Active,22000,gaurav.chopra@acmecorp.example
+EMP0278,Anita Kumar,Female,1988-01-04,38,Sales,Sales Trainee,L1,Pune,Permanent,2021-11-14,5,Sunita Kapoor,Active,24500,anita.kumar@acmecorp.example
+EMP0279,Neeraj Malhotra,Male,1997-12-23,28,Engineering,Software Trainee,L1,Kolkata,Permanent,2021-02-19,5.8,Meenakshi Rao,Active,26500,neeraj.malhotra@acmecorp.example
+EMP0280,Anjali Menon,Female,1982-06-30,44,Customer Support,Support Trainee,L1,Kolkata,Permanent,2017-11-02,9.1,Tapan Ghosh,Active,30000,anjali.menon@acmecorp.example
+EMP0281,Lakshmi Sharma,Female,1986-05-31,40,Engineering,Software Engineer,L2,Kolkata,Permanent,2021-08-10,5.3,Meenakshi Rao,Active,44500,lakshmi.sharma@acmecorp.example
+EMP0282,Aditya Bhat,Male,1989-12-16,36,Sales,Sales Trainee,L1,Kolkata,Probation,2026-07-07,0.4,Vikas Malhotra,Active,30000,aditya.bhat@acmecorp.example
+EMP0283,Swati Bose,Female,1992-06-09,34,Marketing,Senior Marketing Executive,L3,Bengaluru,Permanent,2025-01-21,1.9,Anirban Sen,Active,75000,swati.bose@acmecorp.example
+EMP0284,Priya Mehta,Female,2000-04-11,26,Engineering,Software Trainee,L1,Delhi,Probation,2026-06-13,0.5,Rahul Bhattacharya,Active,19500,priya.mehta@acmecorp.example
+EMP0285,Vikram Kumar,Male,1986-06-15,40,Sales,Sales Trainee,L1,Pune,Permanent,2015-05-21,11.5,Vikas Malhotra,Active,20000,vikram.kumar@acmecorp.example
+EMP0286,Divya Banerjee,Female,1991-01-26,35,Marketing,Head of Marketing,L5,Delhi,Permanent,2013-08-31,13.2,Pooja Khanna,Active,169500,divya.banerjee@acmecorp.example
+EMP0287,Zoya Kumar,Female,1980-05-04,46,Customer Support,Support Manager,L4,Hyderabad,Permanent,2022-03-27,4.7,Tapan Ghosh,Active,93500,zoya.kumar@acmecorp.example
+EMP0288,Pallavi Kulkarni,Female,1974-02-09,52,Sales,Regional Sales Head,L5,Pune,Permanent,2015-03-10,11.7,Sunita Kapoor,Active,167500,pallavi.kulkarni@acmecorp.example
+EMP0289,Priya Patel,Female,1977-06-02,49,Engineering,Software Trainee,L1,Bengaluru,Permanent,2012-04-18,14.6,Rahul Bhattacharya,Active,23000,priya.patel@acmecorp.example
+EMP0290,Amit Yadav,Male,1978-12-23,47,Operations,Operations Trainee,L1,Kolkata,Permanent,2014-05-16,12.5,Farah Siddiqui,Active,22500,amit.yadav@acmecorp.example
+EMP0291,Ishita Sinha,Female,1985-10-01,41,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2017-10-12,9.1,Meenakshi Rao,Active,69000,ishita.sinha@acmecorp.example
+EMP0292,Neeraj Dutta,Male,1987-06-22,39,Engineering,Software Trainee,L1,Delhi,Permanent,2021-03-19,5.7,Meenakshi Rao,Active,19000,neeraj.dutta@acmecorp.example
+EMP0293,Soumya Mukherjee,Male,1982-10-24,44,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2019-02-15,7.8,Meenakshi Rao,Active,77500,soumya.mukherjee@acmecorp.example
+EMP0294,Anita Desai,Female,1974-11-29,52,Engineering,Software Engineer,L2,Bengaluru,Contract,2013-10-15,13.1,Meenakshi Rao,Active,46500,anita.desai@acmecorp.example
+EMP0295,Rohan Kapoor,Male,1994-06-26,32,Engineering,Software Engineer,L2,Kolkata,Probation,2026-08-10,0.3,Rahul Bhattacharya,Active,41000,rohan.kapoor@acmecorp.example
+EMP0296,Priya Menon,Female,1986-06-22,40,Engineering,Engineering Manager,L4,Delhi,Permanent,2012-08-20,14.3,Rahul Bhattacharya,Active,120000,priya.menon@acmecorp.example
+EMP0297,Rekha Chatterjee,Female,1994-09-25,32,Operations,Operations Manager,L4,Bengaluru,Permanent,2017-04-11,9.6,Farah Siddiqui,Active,112500,rekha.chatterjee@acmecorp.example
+EMP0298,Ishita Yadav,Female,1992-09-28,34,Sales,Sales Executive,L2,Bengaluru,Permanent,2026-03-04,0.7,Vikas Malhotra,Active,31500,ishita.yadav@acmecorp.example
+EMP0299,Dev Sen,Male,1988-05-05,38,Engineering,Software Trainee,L1,Delhi,Permanent,2016-07-26,10.3,Rahul Bhattacharya,Active,29000,dev.sen@acmecorp.example
+EMP0300,Priya Thakur,Female,1975-04-04,51,Marketing,Senior Marketing Executive,L3,Bengaluru,Permanent,2014-07-28,12.3,Anirban Sen,Active,51500,priya.thakur@acmecorp.example
+EMP0301,Sunita Menon,Female,1990-08-21,36,Marketing,Senior Marketing Executive,L3,Kolkata,Permanent,2012-10-16,14.1,Anirban Sen,Active,62000,sunita.menon@acmecorp.example
+EMP0302,Anita Malhotra,Female,1997-11-21,29,Marketing,Marketing Executive,L2,Bengaluru,Permanent,2022-05-16,4.5,Anirban Sen,Active,42000,anita.malhotra@acmecorp.example
+EMP0303,Deepa Mishra,Female,2001-08-14,25,Marketing,Marketing Executive,L2,Kolkata,Probation,2026-07-26,0.3,Pooja Khanna,Active,46500,deepa.mishra@acmecorp.example
+EMP0304,Nisha Naidu,Female,2005-08-04,21,Customer Support,Support Trainee,L1,Delhi,Probation,2026-11-12,0,Kiran Desai,Active,23000,nisha.naidu@acmecorp.example
+EMP0305,Neha Sen,Female,1984-11-27,42,Sales,Regional Sales Head,L5,Mumbai,Permanent,2019-08-04,7.3,Sunita Kapoor,Active,194000,neha.sen@acmecorp.example
+EMP0306,Pallavi Sinha,Female,1987-09-25,39,Sales,Sales Trainee,L1,Bengaluru,Permanent,2016-12-01,10,Vikas Malhotra,Active,28000,pallavi.sinha@acmecorp.example
+EMP0307,Ishita Nair,Female,1990-06-05,36,Marketing,Marketing Trainee,L1,Mumbai,Contract,2026-02-09,0.8,Pooja Khanna,Active,29500,ishita.nair@acmecorp.example
+EMP0308,Shreya Mehta,Female,1992-08-28,34,Engineering,Software Engineer,L2,Kolkata,Permanent,2024-01-09,2.9,Meenakshi Rao,Active,48500,shreya.mehta@acmecorp.example
+EMP0309,Shreya Malhotra,Female,1989-03-09,37,Engineering,Software Engineer,L2,Bengaluru,Probation,2026-10-12,0.1,Rahul Bhattacharya,Active,38000,shreya.malhotra@acmecorp.example
+EMP0310,Gaurav Mishra,Male,1992-12-26,33,Customer Support,Senior Support Executive,L3,Kolkata,Permanent,2016-04-28,10.6,Tapan Ghosh,Active,76000,gaurav.mishra@acmecorp.example
+EMP0311,Pooja Roy,Female,1980-04-11,46,Sales,Sales Executive,L2,Pune,Permanent,2018-12-27,7.9,Vikas Malhotra,Active,47500,pooja.roy@acmecorp.example
+EMP0312,Pranav Pillai,Male,1991-08-02,35,Customer Support,Senior Support Executive,L3,Chennai,Permanent,2015-09-24,11.2,Tapan Ghosh,Active,67500,pranav.pillai@acmecorp.example
+EMP0313,Kavya Shah,Female,1994-03-25,32,Engineering,Software Trainee,L1,Bengaluru,Permanent,2022-06-12,4.5,Meenakshi Rao,Active,18000,kavya.shah@acmecorp.example
+EMP0314,Sahil Naidu,Male,1984-12-11,41,Human Resources,HR Manager,L4,Delhi,Permanent,2025-02-03,1.8,Arvind Menon,Active,123000,sahil.naidu@acmecorp.example
+EMP0315,Ananya Saha,Female,1991-09-15,35,Finance,Finance Manager,L4,Bengaluru,Contract,2022-01-04,4.9,Suresh Iyer,Active,106500,ananya.saha@acmecorp.example
+EMP0316,Rekha Nair,Female,1991-04-06,35,Customer Support,Senior Support Executive,L3,Mumbai,Permanent,2023-01-06,3.9,Kiran Desai,Active,57000,rekha.nair@acmecorp.example
+EMP0317,Harsh Malhotra,Male,1996-11-09,30,Engineering,Software Engineer,L2,Kolkata,Permanent,2019-06-25,7.4,Rahul Bhattacharya,Active,32000,harsh.malhotra@acmecorp.example
+EMP0318,Anita Rao,Female,1989-11-30,36,Sales,Senior Sales Executive,L3,Delhi,Permanent,2013-09-15,13.2,Sunita Kapoor,Active,53000,anita.rao@acmecorp.example
+EMP0319,Debashis Desai,Male,1994-06-30,32,Customer Support,Support Executive,L2,Mumbai,Permanent,2023-10-06,3.2,Tapan Ghosh,Active,41000,debashis.desai@acmecorp.example
+EMP0320,Pallavi Nair,Female,1978-07-21,48,Operations,Operations Trainee,L1,Pune,Permanent,2014-04-20,12.6,Farah Siddiqui,Active,21500,pallavi.nair@acmecorp.example
+EMP0321,Vikram Nair,Male,1995-09-16,31,Engineering,Software Trainee,L1,Pune,Permanent,2025-08-28,1.3,Rahul Bhattacharya,Active,23000,vikram.nair@acmecorp.example
+EMP0322,Arjun Sharma,Male,1996-11-21,30,Operations,Operations Trainee,L1,Bengaluru,Permanent,2021-11-26,5,Farah Siddiqui,Active,27000,arjun.sharma@acmecorp.example
+EMP0323,Neha Sharma,Female,1988-06-24,38,Customer Support,Support Executive,L2,Hyderabad,Permanent,2012-10-03,14.2,Tapan Ghosh,Active,39500,neha.sharma@acmecorp.example
+EMP0324,Lakshmi Chopra,Female,1987-07-30,39,Engineering,Engineering Manager,L4,Hyderabad,Permanent,2021-09-11,5.2,Rahul Bhattacharya,Active,92000,lakshmi.chopra@acmecorp.example
+EMP0325,Kunal Joshi,Male,1982-10-04,44,Sales,Sales Trainee,L1,Bengaluru,Permanent,2012-09-05,14.2,Vikas Malhotra,Active,27000,kunal.joshi@acmecorp.example
+EMP0326,Kunal Menon,Male,1988-05-19,38,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2018-08-18,8.3,Rahul Bhattacharya,Active,78000,kunal.menon@acmecorp.example
+EMP0327,Vidya Naidu,Female,1985-03-15,41,Sales,Sales Trainee,L1,Bengaluru,Permanent,2020-12-15,6,Sunita Kapoor,Active,25500,vidya.naidu@acmecorp.example
+EMP0328,Tanvi Iyer,Female,1994-06-30,32,Engineering,Software Trainee,L1,Chennai,Permanent,2021-10-05,5.2,Rahul Bhattacharya,On Notice,26500,tanvi.iyer@acmecorp.example
+EMP0329,Aarav Malhotra,Male,1991-03-20,35,Human Resources,HR Executive,L2,Bengaluru,Permanent,2019-08-09,7.3,Nandini Bose,Active,33000,aarav.malhotra@acmecorp.example
+EMP0330,Zoya Chowdhury,Female,1989-06-15,37,Sales,Sales Trainee,L1,Kolkata,Permanent,2023-02-15,3.8,Sunita Kapoor,Active,26500,zoya.chowdhury@acmecorp.example
+EMP0331,Anita Nair,Female,2004-12-18,21,Sales,Sales Executive,L2,Delhi,Permanent,2026-05-22,0.5,Vikas Malhotra,On Notice,37000,anita.nair@acmecorp.example
+EMP0332,Lakshmi Yadav,Female,1994-06-07,32,Marketing,Senior Marketing Executive,L3,Bengaluru,Contract,2018-02-28,8.8,Anirban Sen,Active,57500,lakshmi.yadav@acmecorp.example
+EMP0333,Aditya Banerjee,Male,1991-09-14,35,Operations,Operations Executive,L2,Delhi,Permanent,2021-04-14,5.6,Farah Siddiqui,Active,46500,aditya.banerjee@acmecorp.example
+EMP0334,Aanya Mehta,Female,1993-10-01,33,Finance,Accounts Trainee,L1,Mumbai,Permanent,2025-09-01,1.2,Rekha Agarwal,Active,29500,aanya.mehta@acmecorp.example
+EMP0335,Swati Sen,Female,1998-07-31,28,Sales,Sales Trainee,L1,Pune,Permanent,2022-10-12,4.1,Vikas Malhotra,Active,25500,swati.sen@acmecorp.example
+EMP0336,Nisha Iyer,Female,1987-06-25,39,Engineering,Director - Engineering,L5,Delhi,Permanent,2014-03-31,12.7,Meenakshi Rao,Active,141500,nisha.iyer@acmecorp.example
+EMP0337,Rahul Thakur,Male,1992-12-12,33,Customer Support,Support Executive,L2,Mumbai,Permanent,2018-02-27,8.8,Kiran Desai,On Notice,34500,rahul.thakur@acmecorp.example
+EMP0338,Varun Iyer,Male,1989-01-18,37,Engineering,Software Trainee,L1,Bengaluru,Permanent,2025-07-05,1.4,Rahul Bhattacharya,Active,26500,varun.iyer@acmecorp.example
+EMP0339,Kavya Yadav,Female,1994-10-24,32,Engineering,Software Trainee,L1,Bengaluru,Permanent,2026-04-02,0.7,Rahul Bhattacharya,On Leave,19000,kavya.yadav@acmecorp.example
+EMP0340,Sunita Roy,Female,1997-08-23,29,Engineering,Software Trainee,L1,Pune,Permanent,2022-12-03,4,Meenakshi Rao,Active,23500,sunita.roy@acmecorp.example
+EMP0341,Neha Banerjee,Female,1997-11-30,28,Operations,Operations Trainee,L1,Pune,Contract,2024-04-30,2.6,Farah Siddiqui,Active,24000,neha.banerjee@acmecorp.example
+EMP0342,Pallavi Malhotra,Female,1995-04-03,31,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2023-01-11,3.9,Sunita Kapoor,Active,59000,pallavi.malhotra@acmecorp.example
+EMP0343,Deepa Bose,Female,1989-04-13,37,Customer Support,Senior Support Executive,L3,Pune,Permanent,2022-07-14,4.4,Tapan Ghosh,Active,75000,deepa.bose@acmecorp.example
+EMP0344,Sanya Verma,Female,1997-11-06,29,Customer Support,Support Trainee,L1,Mumbai,Permanent,2020-12-13,6,Kiran Desai,Active,26500,sanya.verma@acmecorp.example
+EMP0345,Sandeep Agarwal,Male,1998-03-02,28,Customer Support,Support Trainee,L1,Hyderabad,Permanent,2021-04-12,5.6,Kiran Desai,On Notice,22000,sandeep.agarwal@acmecorp.example
+EMP0346,Rajesh Ghosh,Male,2001-01-26,25,Customer Support,Support Trainee,L1,Mumbai,Permanent,2023-04-16,3.6,Kiran Desai,Active,28000,rajesh.ghosh@acmecorp.example
+EMP0347,Deepa Reddy,Female,2004-03-14,22,Marketing,Marketing Trainee,L1,Delhi,Probation,2026-10-01,0.2,Pooja Khanna,Active,24500,deepa.reddy@acmecorp.example
+EMP0348,Pallavi Reddy,Female,1999-07-05,27,Engineering,Software Engineer,L2,Bengaluru,Probation,2026-07-28,0.3,Meenakshi Rao,Active,46000,pallavi.reddy@acmecorp.example
+EMP0349,Debashis Iyer,Male,1993-08-28,33,Engineering,Senior Software Engineer,L3,Pune,Permanent,2021-05-13,5.5,Rahul Bhattacharya,Active,62500,debashis.iyer@acmecorp.example
+EMP0350,Sunita Agarwal,Female,1990-12-18,35,Sales,Sales Manager,L4,Delhi,Permanent,2015-05-14,11.5,Sunita Kapoor,Active,104500,sunita.agarwal@acmecorp.example
+EMP0351,Lakshmi Jain,Female,1998-02-14,28,Engineering,Software Trainee,L1,Hyderabad,Permanent,2021-05-04,5.6,Rahul Bhattacharya,Active,19000,lakshmi.jain@acmecorp.example
+EMP0352,Anil Chatterjee,Male,1985-05-13,41,Operations,Senior Operations Executive,L3,Hyderabad,Permanent,2016-06-17,10.5,Sandeep Joshi,Active,73500,anil.chatterjee@acmecorp.example
+EMP0353,Shreya Sharma,Female,1997-02-24,29,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2020-07-12,6.4,Meenakshi Rao,Active,58000,shreya.sharma@acmecorp.example
+EMP0354,Harsh Joshi,Male,1995-11-03,31,Engineering,Software Engineer,L2,Mumbai,Probation,2026-09-28,0.2,Meenakshi Rao,On Leave,37500,harsh.joshi@acmecorp.example
+EMP0355,Kunal Shah,Male,1978-07-29,48,Engineering,Software Engineer,L2,Mumbai,Permanent,2014-06-29,12.4,Meenakshi Rao,On Leave,31000,kunal.shah@acmecorp.example
+EMP0356,Nikhil Chowdhury,Male,1986-01-12,40,Operations,Operations Executive,L2,Pune,Permanent,2012-12-12,14,Farah Siddiqui,Active,31000,nikhil.chowdhury@acmecorp.example
+EMP0357,Aditya Thakur,Male,1997-05-13,29,Engineering,Software Engineer,L2,Delhi,Permanent,2025-09-18,1.2,Rahul Bhattacharya,Active,32500,aditya.thakur@acmecorp.example
+EMP0358,Debashis Singh,Male,1988-12-30,37,Marketing,Marketing Executive,L2,Kolkata,Contract,2018-03-23,8.7,Anirban Sen,Active,37000,debashis.singh@acmecorp.example
+EMP0359,Anil Singh,Male,1983-12-09,42,Sales,Sales Manager,L4,Mumbai,Permanent,2025-03-05,1.7,Vikas Malhotra,On Leave,82000,anil.singh@acmecorp.example
+EMP0360,Rohan Bhat,Male,1981-10-01,45,Customer Support,Support Executive,L2,Mumbai,Permanent,2017-10-19,9.1,Kiran Desai,Active,33500,rohan.bhat@acmecorp.example
+EMP0361,Anita Kulkarni,Female,1985-02-24,41,Operations,Operations Trainee,L1,Hyderabad,Permanent,2013-01-07,13.9,Farah Siddiqui,Active,25500,anita.kulkarni@acmecorp.example
+EMP0362,Harsh Chowdhury,Male,2002-09-06,24,Operations,Operations Trainee,L1,Bengaluru,Probation,2026-11-05,0.1,Sandeep Joshi,Active,26000,harsh.chowdhury@acmecorp.example
+EMP0363,Rajesh Kulkarni,Male,1981-02-15,45,Customer Support,Support Executive,L2,Pune,Permanent,2018-07-27,8.3,Tapan Ghosh,Active,41000,rajesh.kulkarni@acmecorp.example
+EMP0364,Anil Bhat,Male,1990-01-12,36,Operations,Operations Executive,L2,Delhi,Permanent,2022-05-07,4.6,Sandeep Joshi,Active,36000,anil.bhat@acmecorp.example
+EMP0365,Karan Bhat,Male,2002-06-24,24,Engineering,Software Engineer,L2,Kolkata,Permanent,2023-07-08,3.4,Meenakshi Rao,Active,37000,karan.bhat@acmecorp.example
+EMP0366,Sahil Mishra,Male,1984-05-24,42,Human Resources,HR Trainee,L1,Mumbai,Contract,2018-02-19,8.8,Arvind Menon,On Leave,25000,sahil.mishra@acmecorp.example
+EMP0367,Aanya Chatterjee,Female,1995-03-24,31,Operations,Operations Trainee,L1,Kolkata,Permanent,2019-09-15,7.2,Sandeep Joshi,Active,23000,aanya.chatterjee@acmecorp.example
+EMP0368,Zoya Reddy,Female,1998-12-24,27,Marketing,Marketing Executive,L2,Kolkata,Permanent,2023-06-25,3.4,Pooja Khanna,Active,37000,zoya.reddy@acmecorp.example
+EMP0369,Ananya Nair,Female,1992-07-11,34,Operations,Operations Executive,L2,Pune,Permanent,2019-01-21,7.9,Sandeep Joshi,Active,44000,ananya.nair@acmecorp.example
+EMP0370,Ayaan Pillai,Male,1981-08-19,45,Customer Support,Support Trainee,L1,Delhi,Permanent,2015-02-14,11.8,Tapan Ghosh,Active,29500,ayaan.pillai@acmecorp.example
+EMP0371,Harsh Shah,Male,1999-10-07,27,Engineering,Software Engineer,L2,Kolkata,Permanent,2025-06-26,1.4,Meenakshi Rao,Active,30000,harsh.shah@acmecorp.example
+EMP0372,Vikram Rao,Male,1982-03-22,44,Engineering,Director - Engineering,L5,Delhi,Permanent,2015-02-22,11.8,Meenakshi Rao,On Leave,142000,vikram.rao@acmecorp.example
+EMP0373,Ishita Reddy,Female,1988-09-30,38,Human Resources,HR Trainee,L1,Mumbai,Permanent,2014-04-04,12.7,Arvind Menon,Active,26500,ishita.reddy@acmecorp.example
+EMP0374,Ananya Sinha,Female,2000-07-17,26,Sales,Sales Trainee,L1,Kolkata,Permanent,2024-06-24,2.4,Vikas Malhotra,Active,22500,ananya.sinha@acmecorp.example
+EMP0375,Suresh Pillai,Male,2001-07-02,25,Marketing,Marketing Trainee,L1,Kolkata,Probation,2026-07-29,0.3,Pooja Khanna,Active,25000,suresh.pillai@acmecorp.example
+EMP0376,Soumya Dutta,Male,1993-03-01,33,Operations,Head of Operations,L5,Hyderabad,Permanent,2020-12-04,6,Sandeep Joshi,Active,157500,soumya.dutta@acmecorp.example
+EMP0377,Gaurav Bhat,Male,1991-11-29,35,Customer Support,Support Trainee,L1,Kolkata,Permanent,2021-10-25,5.1,Kiran Desai,Active,25000,gaurav.bhat@acmecorp.example
+EMP0378,Rohan Menon,Male,1988-01-12,38,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2017-09-28,9.2,Meenakshi Rao,Active,51500,rohan.menon@acmecorp.example
+EMP0379,Gaurav Patel,Male,1990-10-21,36,Operations,Operations Executive,L2,Pune,Permanent,2015-11-30,11,Sandeep Joshi,Active,42000,gaurav.patel@acmecorp.example
+EMP0380,Priya Kulkarni,Female,1987-05-02,39,Customer Support,Support Manager,L4,Bengaluru,Permanent,2018-02-26,8.8,Tapan Ghosh,Active,96000,priya.kulkarni@acmecorp.example
+EMP0381,Isha Bhat,Female,1985-07-19,41,Sales,Sales Executive,L2,Bengaluru,Permanent,2014-07-29,12.3,Sunita Kapoor,Active,33500,isha.bhat@acmecorp.example
+EMP0382,Siddharth Bhat,Male,1989-10-22,37,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2014-10-07,12.1,Rahul Bhattacharya,Active,68500,siddharth.bhat@acmecorp.example
+EMP0383,Anjali Sen,Female,1985-02-12,41,Finance,Accounts Trainee,L1,Pune,Permanent,2014-06-09,12.5,Suresh Iyer,Active,20500,anjali.sen@acmecorp.example
+EMP0384,Rohan Nair,Male,1998-05-16,28,Engineering,Software Trainee,L1,Pune,Permanent,2023-10-12,3.1,Rahul Bhattacharya,Active,25500,rohan.nair@acmecorp.example
+EMP0385,Amit Reddy,Male,1995-03-25,31,Engineering,Software Trainee,L1,Pune,Permanent,2023-03-23,3.7,Rahul Bhattacharya,Active,21500,amit.reddy@acmecorp.example
+EMP0386,Rahul Menon,Male,1995-07-31,31,Finance,Accounts Trainee,L1,Delhi,Permanent,2021-04-18,5.6,Rekha Agarwal,Active,25500,rahul.menon@acmecorp.example
+EMP0387,Yash Chopra,Male,1992-06-12,34,Engineering,Software Trainee,L1,Chennai,Permanent,2023-12-20,2.9,Meenakshi Rao,Active,25000,yash.chopra@acmecorp.example
+EMP0388,Anil Menon,Male,1996-10-22,30,Operations,Operations Manager,L4,Bengaluru,Permanent,2026-04-08,0.6,Sandeep Joshi,Active,103500,anil.menon@acmecorp.example
+EMP0389,Priya Bhat,Female,1985-05-16,41,Finance,Senior Accountant,L3,Kolkata,Contract,2013-03-28,13.7,Suresh Iyer,Active,64500,priya.bhat@acmecorp.example
+EMP0390,Ishaan Mehta,Male,2001-10-04,25,Human Resources,HR Trainee,L1,Chennai,Probation,2026-10-30,0.1,Nandini Bose,Active,23000,ishaan.mehta@acmecorp.example
+EMP0391,Sanya Bhat,Female,1994-04-30,32,Sales,Sales Executive,L2,Bengaluru,Permanent,2021-04-14,5.6,Vikas Malhotra,Active,32500,sanya.bhat@acmecorp.example
+EMP0392,Divya Gupta,Female,1999-05-09,27,Customer Support,Support Manager,L4,Bengaluru,Permanent,2021-10-24,5.1,Tapan Ghosh,Active,81500,divya.gupta@acmecorp.example
+EMP0393,Neeraj Chopra,Male,1990-12-01,35,Engineering,Software Trainee,L1,Bengaluru,Permanent,2012-06-24,14.4,Rahul Bhattacharya,Active,27000,neeraj.chopra@acmecorp.example
+EMP0394,Kavya Chopra,Female,1994-11-10,32,Finance,Senior Accountant,L3,Bengaluru,Permanent,2024-12-24,1.9,Rekha Agarwal,Active,73000,kavya.chopra@acmecorp.example
+EMP0395,Nisha Nair,Female,1990-02-08,36,Operations,Senior Operations Executive,L3,Kolkata,Permanent,2023-12-10,3,Sandeep Joshi,Active,71500,nisha.nair@acmecorp.example
+EMP0396,Radhika Mishra,Female,1992-01-15,34,Finance,Finance Controller,L5,Delhi,Permanent,2025-07-20,1.4,Rekha Agarwal,Active,188500,radhika.mishra@acmecorp.example
+EMP0397,Ishita Verma,Female,2002-12-23,23,Engineering,Software Engineer,L2,Kolkata,Probation,2026-07-16,0.4,Rahul Bhattacharya,Active,36000,ishita.verma@acmecorp.example
+EMP0398,Ayaan Sen,Male,1979-07-18,47,Customer Support,Senior Support Executive,L3,Delhi,Contract,2017-03-09,9.7,Tapan Ghosh,On Notice,63500,ayaan.sen@acmecorp.example
+EMP0399,Debashis Kulkarni,Male,1999-02-25,27,Human Resources,HR Executive,L2,Kolkata,Permanent,2026-05-31,0.5,Nandini Bose,On Notice,50000,debashis.kulkarni@acmecorp.example
+EMP0400,Anil Sharma,Male,2000-01-10,26,Customer Support,Senior Support Executive,L3,Mumbai,Permanent,2022-05-15,4.5,Tapan Ghosh,Active,76000,anil.sharma@acmecorp.example
+EMP0401,Rekha Gupta,Female,1974-08-30,52,Marketing,Senior Marketing Executive,L3,Mumbai,Permanent,2014-04-27,12.6,Anirban Sen,Active,57000,rekha.gupta@acmecorp.example
+EMP0402,Varun Chopra,Male,1998-04-01,28,Sales,Sales Executive,L2,Mumbai,Permanent,2021-12-23,4.9,Sunita Kapoor,Active,36000,varun.chopra@acmecorp.example
+EMP0403,Aarav Chatterjee,Male,2000-11-28,26,Customer Support,Support Trainee,L1,Delhi,Probation,2026-11-09,0.1,Kiran Desai,Active,25000,aarav.chatterjee@acmecorp.example
+EMP0404,Karan Sen,Male,1991-09-23,35,Human Resources,Senior HR Executive,L3,Kolkata,Permanent,2018-05-20,8.5,Nandini Bose,Active,60500,karan.sen@acmecorp.example
+EMP0405,Kavya Thakur,Female,1994-10-13,32,Engineering,Engineering Manager,L4,Pune,Permanent,2018-12-29,7.9,Rahul Bhattacharya,Active,103500,kavya.thakur@acmecorp.example
+EMP0406,Anjali Mukherjee,Female,1984-02-03,42,Marketing,Marketing Executive,L2,Delhi,Permanent,2019-10-29,7.1,Pooja Khanna,Active,42000,anjali.mukherjee@acmecorp.example
+EMP0407,Divya Sharma,Female,1987-01-28,39,Engineering,Senior Software Engineer,L3,Pune,Contract,2017-06-03,9.5,Rahul Bhattacharya,Active,61000,divya.sharma@acmecorp.example
+EMP0408,Amit Patel,Male,1991-07-21,35,Customer Support,Support Trainee,L1,Delhi,Contract,2023-01-01,3.9,Kiran Desai,Active,23500,amit.patel@acmecorp.example
+EMP0409,Rohan Singh,Male,1983-12-02,42,Sales,Sales Executive,L2,Mumbai,Permanent,2021-09-11,5.2,Sunita Kapoor,Active,43500,rohan.singh@acmecorp.example
+EMP0410,Nisha Thakur,Female,1981-01-22,45,Marketing,Senior Marketing Executive,L3,Mumbai,Permanent,2016-05-02,10.6,Pooja Khanna,Active,79000,nisha.thakur@acmecorp.example
+EMP0411,Neeraj Yadav,Male,1973-09-17,53,Operations,Senior Operations Executive,L3,Delhi,Permanent,2013-04-05,13.7,Farah Siddiqui,Active,67000,neeraj.yadav@acmecorp.example
+EMP0412,Sandeep Sinha,Male,2001-09-10,25,Sales,Sales Manager,L4,Bengaluru,Permanent,2024-02-22,2.8,Sunita Kapoor,Active,99000,sandeep.sinha@acmecorp.example
+EMP0413,Vikram Pandey,Male,1986-12-21,39,Human Resources,HR Executive,L2,Pune,Permanent,2025-06-21,1.4,Nandini Bose,Active,35000,vikram.pandey@acmecorp.example
+EMP0414,Arjun Chopra,Male,1989-06-03,37,Sales,Sales Executive,L2,Mumbai,Contract,2018-05-30,8.5,Vikas Malhotra,Active,45500,arjun.chopra@acmecorp.example
+EMP0415,Gaurav Iyer,Male,1986-01-08,40,Sales,Sales Trainee,L1,Bengaluru,Permanent,2018-10-14,8.1,Sunita Kapoor,On Notice,20000,gaurav.iyer@acmecorp.example
+EMP0416,Meera Joshi,Female,1993-06-07,33,Engineering,Software Engineer,L2,Bengaluru,Permanent,2018-11-08,8.1,Rahul Bhattacharya,Active,43000,meera.joshi@acmecorp.example
+EMP0417,Abhishek Banerjee,Male,1994-02-03,32,Operations,Operations Executive,L2,Mumbai,Permanent,2021-03-18,5.7,Farah Siddiqui,Active,32500,abhishek.banerjee@acmecorp.example
+EMP0418,Debashis Nair,Male,1982-09-03,44,Marketing,Senior Marketing Executive,L3,Kolkata,Permanent,2013-03-30,13.7,Anirban Sen,Active,69500,debashis.nair@acmecorp.example
+EMP0419,Riya Sinha,Female,1978-12-29,47,Engineering,Engineering Manager,L4,Mumbai,Permanent,2014-04-28,12.6,Rahul Bhattacharya,Active,97500,riya.sinha@acmecorp.example
+EMP0420,Aditya Bose,Male,1992-05-06,34,Customer Support,Support Manager,L4,Bengaluru,Permanent,2017-10-27,9.1,Kiran Desai,Active,88500,aditya.bose@acmecorp.example
+EMP0421,Aditi Jain,Female,1986-01-05,40,Human Resources,HR Executive,L2,Delhi,Permanent,2023-08-14,3.3,Arvind Menon,Active,32500,aditi.jain@acmecorp.example
+EMP0422,Sanya Gupta,Female,1984-12-23,41,Sales,Sales Executive,L2,Hyderabad,Permanent,2016-05-09,10.6,Vikas Malhotra,Active,37500,sanya.gupta@acmecorp.example
+EMP0423,Gaurav Singh,Male,1991-04-28,35,Sales,Sales Trainee,L1,Mumbai,Contract,2021-08-10,5.3,Vikas Malhotra,Active,25500,gaurav.singh@acmecorp.example
+EMP0424,Ishita Iyer,Female,1989-06-15,37,Sales,Sales Executive,L2,Chennai,Contract,2020-06-05,6.5,Vikas Malhotra,Active,48500,ishita.iyer@acmecorp.example
+EMP0425,Riya Joshi,Female,1986-03-27,40,Operations,Operations Manager,L4,Pune,Permanent,2018-04-10,8.6,Farah Siddiqui,Active,129500,riya.joshi@acmecorp.example
+EMP0426,Soumya Shah,Male,1985-03-05,41,Customer Support,Support Trainee,L1,Kolkata,Permanent,2021-03-25,5.7,Tapan Ghosh,Active,27000,soumya.shah@acmecorp.example
+EMP0427,Aditi Banerjee,Female,2001-07-28,25,Sales,Sales Trainee,L1,Kolkata,Probation,2026-06-09,0.5,Vikas Malhotra,Active,21000,aditi.banerjee@acmecorp.example
+EMP0428,Pallavi Sharma,Female,1988-05-27,38,Engineering,Software Trainee,L1,Bengaluru,Permanent,2024-06-16,2.5,Meenakshi Rao,On Notice,21500,pallavi.sharma@acmecorp.example
+EMP0429,Kavya Rao,Female,1994-04-25,32,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2023-02-21,3.8,Rahul Bhattacharya,Active,108000,kavya.rao@acmecorp.example
+EMP0430,Aditi Chopra,Female,1995-01-10,31,Operations,Operations Trainee,L1,Hyderabad,Permanent,2017-12-24,8.9,Farah Siddiqui,Active,24500,aditi.chopra@acmecorp.example
+EMP0431,Rekha Pandey,Female,1990-07-28,36,Marketing,Marketing Executive,L2,Pune,Permanent,2012-01-13,14.9,Pooja Khanna,Active,46000,rekha.pandey@acmecorp.example
+EMP0432,Anita Sen,Female,1980-10-14,46,Marketing,Marketing Trainee,L1,Bengaluru,Permanent,2013-01-18,13.9,Anirban Sen,Active,25000,anita.sen@acmecorp.example
+EMP0433,Kavya Banerjee,Female,1983-02-28,43,Engineering,Engineering Manager,L4,Delhi,Permanent,2013-05-29,13.5,Rahul Bhattacharya,Active,103000,kavya.banerjee@acmecorp.example
+EMP0434,Madhuri Sharma,Female,1990-12-04,35,Customer Support,Support Manager,L4,Hyderabad,Permanent,2025-01-27,1.8,Tapan Ghosh,Active,92500,madhuri.sharma@acmecorp.example
+EMP0435,Ananya Dutta,Female,1986-03-04,40,Engineering,Software Engineer,L2,Bengaluru,Permanent,2023-08-16,3.3,Meenakshi Rao,Active,34000,ananya.dutta@acmecorp.example
+EMP0436,Sahil Ghosh,Male,1996-11-17,30,Sales,Sales Executive,L2,Bengaluru,Probation,2026-06-18,0.5,Vikas Malhotra,Active,36500,sahil.ghosh@acmecorp.example
+EMP0437,Anita Menon,Female,1980-10-04,46,Sales,Senior Sales Executive,L3,Delhi,Permanent,2015-03-13,11.7,Sunita Kapoor,Active,73500,anita.menon@acmecorp.example
+EMP0438,Madhuri Naidu,Female,1994-06-27,32,Human Resources,Senior HR Executive,L3,Pune,Permanent,2022-05-06,4.6,Arvind Menon,Active,73500,madhuri.naidu@acmecorp.example
+EMP0439,Rohan Desai,Male,1980-06-26,46,Engineering,Software Engineer,L2,Kolkata,Permanent,2014-09-30,12.2,Rahul Bhattacharya,Active,43000,rohan.desai@acmecorp.example
+EMP0440,Meera Malhotra,Female,1986-01-27,40,Human Resources,HR Trainee,L1,Bengaluru,Permanent,2013-05-15,13.5,Nandini Bose,Active,23000,meera.malhotra@acmecorp.example
+EMP0441,Ayaan Reddy,Male,2003-03-03,23,Engineering,Software Engineer,L2,Kolkata,Probation,2026-11-03,0.1,Meenakshi Rao,Active,39000,ayaan.reddy@acmecorp.example
+EMP0442,Ananya Iyer,Female,1993-03-21,33,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2018-08-03,8.3,Meenakshi Rao,Active,55500,ananya.iyer@acmecorp.example
+EMP0443,Varun Kumar,Male,1981-08-12,45,Operations,Senior Operations Executive,L3,Delhi,Permanent,2019-04-04,7.7,Farah Siddiqui,Active,64500,varun.kumar@acmecorp.example
+EMP0444,Pooja Singh,Female,2004-06-03,22,Engineering,Software Trainee,L1,Mumbai,Permanent,2025-08-04,1.3,Meenakshi Rao,Active,21500,pooja.singh@acmecorp.example
+EMP0445,Meera Saha,Female,1992-09-08,34,Operations,Operations Trainee,L1,Chennai,Permanent,2023-03-19,3.7,Sandeep Joshi,On Leave,26500,meera.saha@acmecorp.example
+EMP0446,Ananya Reddy,Female,1999-12-31,26,Sales,Sales Executive,L2,Kolkata,Permanent,2023-02-08,3.8,Vikas Malhotra,Active,35500,ananya.reddy@acmecorp.example
+EMP0447,Pooja Rao,Female,1991-12-22,34,Operations,Operations Manager,L4,Delhi,Permanent,2015-01-23,11.9,Sandeep Joshi,Active,99500,pooja.rao@acmecorp.example
+EMP0448,Meera Shah,Female,1977-01-06,49,Finance,Finance Controller,L5,Pune,Permanent,2016-04-25,10.6,Rekha Agarwal,Active,172500,meera.shah@acmecorp.example
+EMP0449,Sahil Chopra,Male,1974-08-14,52,Engineering,Software Engineer,L2,Bengaluru,Permanent,2013-03-09,13.7,Rahul Bhattacharya,On Notice,32000,sahil.chopra@acmecorp.example
+EMP0450,Arjun Menon,Male,1986-04-21,40,Sales,Senior Sales Executive,L3,Bengaluru,Permanent,2015-04-12,11.6,Sunita Kapoor,On Notice,54000,arjun.menon@acmecorp.example
+EMP0451,Siddharth Banerjee,Male,1986-08-12,40,Customer Support,Support Trainee,L1,Bengaluru,Permanent,2013-06-23,13.4,Kiran Desai,Active,28500,siddharth.banerjee@acmecorp.example
+EMP0452,Ishita Kapoor,Female,1997-12-29,28,Engineering,Engineering Manager,L4,Hyderabad,Permanent,2022-04-27,4.6,Rahul Bhattacharya,Active,118000,ishita.kapoor@acmecorp.example
+EMP0453,Aditya Pillai,Male,1974-06-19,52,Operations,Operations Executive,L2,Kolkata,Permanent,2012-01-06,14.9,Sandeep Joshi,Active,42000,aditya.pillai@acmecorp.example
+EMP0454,Kavya Gupta,Female,1984-01-02,42,Sales,Senior Sales Executive,L3,Hyderabad,Permanent,2024-11-01,2.1,Vikas Malhotra,Active,77000,kavya.gupta@acmecorp.example
+EMP0455,Tanvi Sharma,Female,2000-06-08,26,Engineering,Software Trainee,L1,Mumbai,Permanent,2024-03-24,2.7,Meenakshi Rao,Active,23000,tanvi.sharma@acmecorp.example
+EMP0456,Aditya Pandey,Male,1987-04-15,39,Sales,Sales Trainee,L1,Chennai,Permanent,2018-11-21,8,Vikas Malhotra,On Notice,24000,aditya.pandey@acmecorp.example
+EMP0457,Madhuri Chatterjee,Female,1981-07-21,45,Marketing,Senior Marketing Executive,L3,Mumbai,Permanent,2018-04-14,8.6,Pooja Khanna,On Notice,67000,madhuri.chatterjee@acmecorp.example
+EMP0458,Sunita Yadav,Female,1990-05-17,36,Engineering,Software Trainee,L1,Kolkata,Permanent,2024-08-22,2.3,Meenakshi Rao,Active,26000,sunita.yadav@acmecorp.example
+EMP0459,Nikhil Mehta,Male,1985-05-07,41,Engineering,Senior Software Engineer,L3,Mumbai,Contract,2020-03-12,6.7,Meenakshi Rao,Active,60000,nikhil.mehta@acmecorp.example
+EMP0460,Nikhil Ghosh,Male,1987-02-07,39,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2017-08-15,9.3,Anirban Sen,Active,29500,nikhil.ghosh@acmecorp.example
+EMP0461,Lakshmi Naidu,Female,1986-03-27,40,Sales,Senior Sales Executive,L3,Chennai,Permanent,2015-05-23,11.5,Vikas Malhotra,Active,71000,lakshmi.naidu@acmecorp.example
+EMP0462,Rahul Sinha,Male,1988-08-29,38,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2020-05-12,6.6,Vikas Malhotra,Active,71000,rahul.sinha@acmecorp.example
+EMP0463,Pooja Sharma,Female,1995-07-17,31,Human Resources,HR Executive,L2,Delhi,Probation,2026-11-11,0.1,Arvind Menon,Active,49000,pooja.sharma@acmecorp.example
+EMP0464,Anil Iyer,Male,1985-02-15,41,Customer Support,Support Trainee,L1,Pune,Permanent,2012-11-13,14,Kiran Desai,Active,22000,anil.iyer@acmecorp.example
+EMP0465,Rekha Pillai,Female,1996-05-01,30,Sales,Sales Trainee,L1,Bengaluru,Permanent,2019-11-16,7,Sunita Kapoor,Active,20500,rekha.pillai@acmecorp.example
+EMP0466,Yash Mishra,Male,1991-04-11,35,Customer Support,Head of Support,L5,Pune,Permanent,2019-06-26,7.4,Tapan Ghosh,Active,148500,yash.mishra@acmecorp.example
+EMP0467,Varun Yadav,Male,1989-07-14,37,Finance,Accounts Trainee,L1,Kolkata,Permanent,2023-04-05,3.7,Rekha Agarwal,Active,21500,varun.yadav@acmecorp.example
+EMP0468,Abhishek Mishra,Male,1989-02-27,37,Sales,Sales Trainee,L1,Bengaluru,Permanent,2019-08-06,7.3,Sunita Kapoor,Active,22000,abhishek.mishra@acmecorp.example
+EMP0469,Anil Gupta,Male,1984-11-20,42,Human Resources,HR Executive,L2,Bengaluru,Permanent,2021-04-09,5.6,Arvind Menon,Active,33500,anil.gupta@acmecorp.example
+EMP0470,Sneha Kulkarni,Female,1976-05-31,50,Finance,Senior Accountant,L3,Kolkata,Permanent,2012-08-19,14.3,Suresh Iyer,Active,58500,sneha.kulkarni@acmecorp.example
+EMP0471,Sandeep Sharma,Male,1982-01-04,44,Operations,Operations Manager,L4,Mumbai,Permanent,2022-07-09,4.4,Sandeep Joshi,Active,107500,sandeep.sharma@acmecorp.example
+EMP0472,Riya Desai,Female,1994-06-13,32,Human Resources,Senior HR Executive,L3,Mumbai,Permanent,2024-05-19,2.5,Nandini Bose,Active,79000,riya.desai@acmecorp.example
+EMP0473,Rajesh Sharma,Male,1995-05-14,31,Customer Support,Support Executive,L2,Hyderabad,Permanent,2026-03-15,0.7,Tapan Ghosh,Active,46500,rajesh.sharma@acmecorp.example
+EMP0474,Suresh Banerjee,Male,1998-01-29,28,Marketing,Senior Marketing Executive,L3,Delhi,Permanent,2026-05-04,0.6,Anirban Sen,Active,76500,suresh.banerjee@acmecorp.example
+EMP0475,Amit Malhotra,Male,1994-09-21,32,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2025-01-07,1.9,Sunita Kapoor,Active,57500,amit.malhotra@acmecorp.example
+EMP0476,Vivek Patel,Male,1993-08-02,33,Operations,Operations Executive,L2,Bengaluru,Permanent,2016-12-01,10,Farah Siddiqui,On Notice,44000,vivek.patel@acmecorp.example
+EMP0477,Karan Shah,Male,1993-03-05,33,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2016-08-10,10.3,Rahul Bhattacharya,Active,66000,karan.shah@acmecorp.example
+EMP0478,Pranav Das,Male,1980-04-06,46,Sales,Sales Trainee,L1,Bengaluru,Permanent,2016-01-28,10.8,Vikas Malhotra,Active,22500,pranav.das@acmecorp.example
+EMP0479,Sahil Kapoor,Male,1988-09-30,38,Human Resources,HR Executive,L2,Hyderabad,Permanent,2021-08-11,5.3,Arvind Menon,Active,36000,sahil.kapoor@acmecorp.example
+EMP0480,Radhika Jain,Female,1991-04-30,35,Finance,Accounts Executive,L2,Kolkata,Permanent,2017-06-15,9.5,Suresh Iyer,Active,33500,radhika.jain@acmecorp.example
+EMP0481,Nikhil Banerjee,Male,1987-08-03,39,Sales,Sales Executive,L2,Bengaluru,Permanent,2013-11-13,13,Vikas Malhotra,Active,33500,nikhil.banerjee@acmecorp.example
+EMP0482,Zoya Saha,Female,1982-09-04,44,Engineering,Software Trainee,L1,Bengaluru,Permanent,2018-07-16,8.4,Meenakshi Rao,Active,24500,zoya.saha@acmecorp.example
+EMP0483,Riya Reddy,Female,1995-02-01,31,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2021-07-04,5.4,Rahul Bhattacharya,Active,52000,riya.reddy@acmecorp.example
+EMP0484,Gaurav Das,Male,1991-10-25,35,Sales,Sales Executive,L2,Bengaluru,Probation,2026-09-30,0.2,Vikas Malhotra,Active,30500,gaurav.das@acmecorp.example
+EMP0485,Isha Joshi,Female,1991-06-25,35,Operations,Senior Operations Executive,L3,Chennai,Permanent,2020-08-29,6.3,Farah Siddiqui,Active,70000,isha.joshi@acmecorp.example
+EMP0486,Madhuri Banerjee,Female,2000-11-18,26,Sales,Sales Executive,L2,Mumbai,Probation,2026-11-09,0.1,Vikas Malhotra,Active,42000,madhuri.banerjee@acmecorp.example
+EMP0487,Ananya Kumar,Female,1972-03-31,54,Engineering,Engineering Manager,L4,Kolkata,Permanent,2012-11-23,14,Meenakshi Rao,Active,109500,ananya.kumar@acmecorp.example
+EMP0488,Ishita Banerjee,Female,1987-03-27,39,Marketing,Marketing Executive,L2,Hyderabad,Permanent,2023-05-27,3.5,Pooja Khanna,Active,41000,ishita.banerjee@acmecorp.example
+EMP0489,Gaurav Kapoor,Male,1983-01-18,43,Operations,Operations Executive,L2,Bengaluru,Permanent,2013-05-15,13.5,Farah Siddiqui,Active,44000,gaurav.kapoor@acmecorp.example
+EMP0490,Anjali Thakur,Female,1983-08-19,43,Engineering,Software Trainee,L1,Bengaluru,Permanent,2016-08-05,10.3,Meenakshi Rao,Active,27500,anjali.thakur@acmecorp.example
+EMP0491,Aarav Thakur,Male,1989-10-28,37,Finance,Accounts Executive,L2,Pune,Permanent,2015-09-17,11.2,Suresh Iyer,On Notice,32500,aarav.thakur@acmecorp.example
+EMP0492,Sahil Rao,Male,1975-08-21,51,Engineering,Engineering Manager,L4,Kolkata,Permanent,2014-11-12,12,Meenakshi Rao,Active,84000,sahil.rao@acmecorp.example
+EMP0493,Ishaan Verma,Male,1980-12-05,45,Finance,Finance Controller,L5,Delhi,Permanent,2016-04-29,10.6,Suresh Iyer,Active,147500,ishaan.verma@acmecorp.example
+EMP0494,Radhika Nair,Female,1985-12-09,40,Finance,Accounts Trainee,L1,Kolkata,Permanent,2018-09-16,8.2,Rekha Agarwal,Active,28500,radhika.nair@acmecorp.example
+EMP0495,Neeraj Sinha,Male,1982-10-02,44,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2015-07-18,11.4,Meenakshi Rao,Active,56000,neeraj.sinha@acmecorp.example
+EMP0496,Sneha Joshi,Female,1994-10-05,32,Operations,Senior Operations Executive,L3,Kolkata,Permanent,2024-02-08,2.8,Farah Siddiqui,Active,70000,sneha.joshi@acmecorp.example
+EMP0497,Anjali Pandey,Female,1974-06-22,52,Finance,Finance Manager,L4,Mumbai,Permanent,2016-11-19,10,Suresh Iyer,Active,119000,anjali.pandey@acmecorp.example
+EMP0498,Ishaan Chopra,Male,1985-08-12,41,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2020-12-21,5.9,Sunita Kapoor,Active,64500,ishaan.chopra@acmecorp.example
+EMP0499,Aanya Chopra,Female,1980-10-05,46,Engineering,Senior Software Engineer,L3,Hyderabad,Permanent,2015-02-01,11.8,Meenakshi Rao,Active,77500,aanya.chopra@acmecorp.example
+EMP0500,Pallavi Gupta,Female,1985-06-21,41,Engineering,Software Trainee,L1,Delhi,Permanent,2012-09-24,14.2,Meenakshi Rao,Active,26000,pallavi.gupta@acmecorp.example
+EMP0501,Harsh Rao,Male,1988-06-10,38,Operations,Operations Executive,L2,Bengaluru,Permanent,2020-05-02,6.6,Sandeep Joshi,Active,36000,harsh.rao@acmecorp.example
+EMP0502,Yash Mukherjee,Male,1988-04-05,38,Operations,Operations Executive,L2,Bengaluru,Permanent,2021-02-03,5.8,Farah Siddiqui,Active,44000,yash.mukherjee@acmecorp.example
+EMP0503,Rohan Reddy,Male,1989-06-24,37,Finance,Senior Accountant,L3,Bengaluru,Permanent,2015-10-08,11.1,Suresh Iyer,Active,51500,rohan.reddy@acmecorp.example
+EMP0504,Dev Sharma,Male,1999-01-30,27,Operations,Operations Executive,L2,Bengaluru,Contract,2024-05-18,2.5,Sandeep Joshi,Active,31500,dev.sharma@acmecorp.example
+EMP0505,Madhuri Rao,Female,1993-09-08,33,Marketing,Marketing Executive,L2,Mumbai,Probation,2026-06-18,0.5,Pooja Khanna,Active,36500,madhuri.rao@acmecorp.example
+EMP0506,Anil Verma,Male,1990-07-21,36,Finance,Finance Controller,L5,Pune,Permanent,2018-05-14,8.5,Rekha Agarwal,Active,140500,anil.verma@acmecorp.example
+EMP0507,Suresh Verma,Male,1983-08-19,43,Sales,Sales Trainee,L1,Kolkata,Permanent,2015-11-28,11,Sunita Kapoor,Active,19000,suresh.verma@acmecorp.example
+EMP0508,Ishita Bhat,Female,1981-05-04,45,Finance,Accounts Executive,L2,Hyderabad,Permanent,2016-12-25,9.9,Suresh Iyer,Active,45500,ishita.bhat@acmecorp.example
+EMP0509,Nikhil Sharma,Male,1998-03-05,28,Sales,Senior Sales Executive,L3,Mumbai,Contract,2020-08-06,6.3,Vikas Malhotra,Active,55500,nikhil.sharma@acmecorp.example
+EMP0510,Amit Shah,Male,1977-07-31,49,Engineering,Software Engineer,L2,Delhi,Permanent,2012-12-17,14,Rahul Bhattacharya,Active,42500,amit.shah@acmecorp.example
+EMP0511,Soumya Gupta,Male,1982-05-07,44,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2014-04-14,12.6,Rahul Bhattacharya,Active,122000,soumya.gupta@acmecorp.example
+EMP0512,Priya Das,Female,1990-11-13,36,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2018-04-04,8.7,Rahul Bhattacharya,Active,77500,priya.das@acmecorp.example
+EMP0513,Radhika Chatterjee,Female,1977-07-26,49,Sales,Sales Executive,L2,Bengaluru,Permanent,2014-12-09,12,Sunita Kapoor,Active,43500,radhika.chatterjee@acmecorp.example
+EMP0514,Aarav Menon,Male,1992-04-21,34,Engineering,Senior Software Engineer,L3,Mumbai,Contract,2015-11-27,11,Meenakshi Rao,Active,69000,aarav.menon@acmecorp.example
+EMP0515,Vidya Ghosh,Female,1980-03-18,46,Sales,Sales Executive,L2,Mumbai,Permanent,2016-03-08,10.7,Sunita Kapoor,Active,49000,vidya.ghosh@acmecorp.example
+EMP0516,Priya Rao,Female,1998-10-01,28,Engineering,Director - Engineering,L5,Mumbai,Permanent,2020-04-11,6.6,Meenakshi Rao,Active,185500,priya.rao@acmecorp.example
+EMP0517,Priya Pillai,Female,1991-12-28,34,Engineering,Software Engineer,L2,Kolkata,Permanent,2026-05-26,0.5,Meenakshi Rao,Active,35500,priya.pillai@acmecorp.example
+EMP0518,Ishaan Sen,Male,1998-10-01,28,Engineering,Software Trainee,L1,Delhi,Permanent,2023-05-11,3.6,Rahul Bhattacharya,Active,19000,ishaan.sen@acmecorp.example
+EMP0519,Riya Saha,Female,1983-10-15,43,Engineering,Software Engineer,L2,Bengaluru,Permanent,2016-07-02,10.4,Rahul Bhattacharya,Active,31500,riya.saha@acmecorp.example
+EMP0520,Dev Malhotra,Male,1980-06-21,46,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2015-06-15,11.5,Rahul Bhattacharya,Active,121000,dev.malhotra@acmecorp.example
+EMP0521,Sneha Mishra,Female,1989-09-09,37,Engineering,Senior Software Engineer,L3,Mumbai,Permanent,2020-09-23,6.2,Rahul Bhattacharya,Active,61000,sneha.mishra@acmecorp.example
+EMP0522,Rohan Kumar,Male,2000-02-23,26,Human Resources,HR Head,L5,Delhi,Permanent,2025-01-30,1.8,Nandini Bose,Active,188000,rohan.kumar@acmecorp.example
+EMP0523,Deepa Roy,Female,1997-01-31,29,Operations,Operations Trainee,L1,Mumbai,Permanent,2025-04-27,1.6,Sandeep Joshi,Active,29000,deepa.roy@acmecorp.example
+EMP0524,Isha Patel,Female,1993-12-26,32,Engineering,Software Engineer,L2,Bengaluru,Permanent,2017-06-26,9.4,Meenakshi Rao,Active,45000,isha.patel@acmecorp.example
+EMP0525,Dev Iyer,Male,1993-06-14,33,Engineering,Software Trainee,L1,Bengaluru,Permanent,2018-02-18,8.8,Rahul Bhattacharya,Active,29500,dev.iyer@acmecorp.example
+EMP0526,Gaurav Ghosh,Male,1973-08-12,53,Engineering,Engineering Manager,L4,Bengaluru,Contract,2012-08-24,14.3,Rahul Bhattacharya,Active,114500,gaurav.ghosh@acmecorp.example
+EMP0527,Karan Thakur,Male,1991-09-18,35,Finance,Accounts Trainee,L1,Kolkata,Permanent,2021-01-22,5.9,Suresh Iyer,Active,18000,karan.thakur@acmecorp.example
+EMP0528,Pallavi Kumar,Female,1977-02-04,49,Marketing,Marketing Executive,L2,Bengaluru,Permanent,2015-05-31,11.5,Pooja Khanna,Active,32000,pallavi.kumar@acmecorp.example
+EMP0529,Aditya Saha,Male,1979-06-01,47,Sales,Sales Trainee,L1,Bengaluru,Permanent,2012-09-29,14.2,Vikas Malhotra,Active,25000,aditya.saha@acmecorp.example
+EMP0530,Madhuri Chopra,Female,1975-07-02,51,Engineering,Engineering Manager,L4,Mumbai,Permanent,2013-07-05,13.4,Rahul Bhattacharya,Active,90500,madhuri.chopra@acmecorp.example
+EMP0531,Dev Singh,Male,1990-12-19,35,Finance,Accounts Executive,L2,Kolkata,Permanent,2014-08-16,12.3,Rekha Agarwal,Active,32000,dev.singh@acmecorp.example
+EMP0532,Manish Kumar,Male,2000-11-20,26,Engineering,Software Engineer,L2,Mumbai,Probation,2026-09-10,0.2,Meenakshi Rao,Active,41500,manish.kumar@acmecorp.example
+EMP0533,Tanvi Sinha,Female,1981-06-21,45,Customer Support,Support Trainee,L1,Kolkata,Permanent,2018-01-22,8.9,Kiran Desai,Active,26500,tanvi.sinha@acmecorp.example
+EMP0534,Sanya Chopra,Female,1994-08-14,32,Engineering,Software Trainee,L1,Delhi,Permanent,2023-05-29,3.5,Rahul Bhattacharya,Active,28000,sanya.chopra@acmecorp.example
+EMP0535,Amit Singh,Male,1993-03-26,33,Sales,Sales Trainee,L1,Delhi,Permanent,2024-09-06,2.2,Vikas Malhotra,Active,26000,amit.singh@acmecorp.example
+EMP0536,Rekha Chopra,Female,1989-11-29,37,Customer Support,Support Executive,L2,Delhi,Probation,2026-08-05,0.3,Tapan Ghosh,Active,36500,rekha.chopra@acmecorp.example
+EMP0537,Aanya Roy,Female,1995-11-27,31,Sales,Senior Sales Executive,L3,Bengaluru,Permanent,2021-02-02,5.8,Sunita Kapoor,Active,50000,aanya.roy@acmecorp.example
+EMP0538,Neeraj Patel,Male,1982-05-06,44,Finance,Senior Accountant,L3,Mumbai,Permanent,2022-07-24,4.4,Suresh Iyer,Active,59000,neeraj.patel@acmecorp.example
+EMP0539,Tanvi Ghosh,Female,1986-05-03,40,Marketing,Marketing Executive,L2,Kolkata,Permanent,2015-02-05,11.8,Pooja Khanna,Active,40500,tanvi.ghosh@acmecorp.example
+EMP0540,Pallavi Verma,Female,1979-10-27,47,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2013-01-02,13.9,Sunita Kapoor,Active,58000,pallavi.verma@acmecorp.example
+EMP0541,Harsh Jain,Male,1987-07-29,39,Operations,Operations Trainee,L1,Pune,Permanent,2016-05-21,10.5,Farah Siddiqui,Active,21500,harsh.jain@acmecorp.example
+EMP0542,Sandeep Joshi,Male,1973-05-27,53,Finance,Finance Controller,L5,Kolkata,Permanent,2012-05-28,14.5,Rekha Agarwal,Active,171000,sandeep.joshi@acmecorp.example
+EMP0543,Sanya Agarwal,Female,1984-03-23,42,Operations,Operations Manager,L4,Delhi,Permanent,2015-11-19,11,Farah Siddiqui,Active,112000,sanya.agarwal@acmecorp.example
+EMP0544,Sanya Mishra,Female,1990-12-23,35,Customer Support,Support Trainee,L1,Bengaluru,Permanent,2015-01-22,11.9,Kiran Desai,Active,29000,sanya.mishra@acmecorp.example
+EMP0545,Aanya Sen,Female,1988-04-28,38,Engineering,Software Trainee,L1,Chennai,Permanent,2013-02-14,13.8,Meenakshi Rao,Active,22000,aanya.sen@acmecorp.example
+EMP0546,Sanya Sen,Female,1995-04-03,31,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2018-08-24,8.3,Pooja Khanna,Active,24000,sanya.sen@acmecorp.example
+EMP0547,Aditi Menon,Female,1986-01-06,40,Customer Support,Support Executive,L2,Pune,Permanent,2015-08-04,11.3,Kiran Desai,Active,48500,aditi.menon@acmecorp.example
+EMP0548,Dev Chopra,Male,1986-11-23,40,Engineering,Software Engineer,L2,Kolkata,Contract,2022-03-08,4.7,Meenakshi Rao,Active,49000,dev.chopra@acmecorp.example
+EMP0549,Tanya Mishra,Female,1978-01-28,48,Customer Support,Support Manager,L4,Delhi,Contract,2017-03-25,9.7,Kiran Desai,Active,114500,tanya.mishra@acmecorp.example
+EMP0550,Sandeep Thakur,Male,1977-12-31,48,Finance,Accounts Trainee,L1,Delhi,Permanent,2012-11-03,14.1,Suresh Iyer,Active,28000,sandeep.thakur@acmecorp.example
+EMP0551,Manish Shah,Male,1985-07-18,41,Marketing,Senior Marketing Executive,L3,Pune,Contract,2020-07-21,6.4,Pooja Khanna,Active,57500,manish.shah@acmecorp.example
+EMP0552,Vikram Mehta,Male,1991-03-29,35,Human Resources,HR Trainee,L1,Kolkata,Permanent,2016-03-11,10.7,Arvind Menon,Active,21500,vikram.mehta@acmecorp.example
+EMP0553,Swati Naidu,Female,2001-08-08,25,Engineering,Software Trainee,L1,Kolkata,Permanent,2025-11-07,1.1,Rahul Bhattacharya,Active,19500,swati.naidu@acmecorp.example
+EMP0554,Tanvi Menon,Female,1982-01-24,44,Engineering,Software Engineer,L2,Bengaluru,Contract,2014-04-21,12.6,Rahul Bhattacharya,Active,32500,tanvi.menon@acmecorp.example
+EMP0555,Ishita Chowdhury,Female,1989-05-08,37,Engineering,Senior Software Engineer,L3,Delhi,Permanent,2018-10-14,8.1,Rahul Bhattacharya,Active,50000,ishita.chowdhury@acmecorp.example
+EMP0556,Neeraj Ghosh,Male,1991-01-22,35,Human Resources,HR Executive,L2,Kolkata,Permanent,2015-11-15,11,Arvind Menon,Active,46000,neeraj.ghosh@acmecorp.example
+EMP0557,Siddharth Sinha,Male,1985-08-21,41,Engineering,Software Engineer,L2,Pune,Contract,2021-09-12,5.2,Meenakshi Rao,Active,49000,siddharth.sinha@acmecorp.example
+EMP0558,Neeraj Agarwal,Male,1973-08-27,53,Customer Support,Senior Support Executive,L3,Hyderabad,Permanent,2012-02-18,14.8,Kiran Desai,On Leave,77000,neeraj.agarwal@acmecorp.example
+EMP0559,Rahul Patel,Male,1994-04-06,32,Marketing,Marketing Manager,L4,Kolkata,Permanent,2026-04-03,0.7,Anirban Sen,Active,124000,rahul.patel@acmecorp.example
+EMP0560,Aarav Singh,Male,1986-06-12,40,Human Resources,Senior HR Executive,L3,Bengaluru,Permanent,2024-11-20,2,Nandini Bose,Active,80000,aarav.singh@acmecorp.example
+EMP0561,Shreya Das,Female,1983-03-21,43,Engineering,Software Engineer,L2,Delhi,Permanent,2016-04-25,10.6,Rahul Bhattacharya,Active,42000,shreya.das@acmecorp.example
+EMP0562,Zoya Yadav,Female,1989-09-19,37,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2024-09-19,2.2,Rahul Bhattacharya,Active,98000,zoya.yadav@acmecorp.example
+EMP0563,Kunal Iyer,Male,1987-03-26,39,Sales,Sales Trainee,L1,Mumbai,Permanent,2012-07-23,14.4,Sunita Kapoor,Active,22500,kunal.iyer@acmecorp.example
+EMP0564,Sneha Chatterjee,Female,1995-08-05,31,Engineering,Software Trainee,L1,Bengaluru,Permanent,2019-04-09,7.6,Meenakshi Rao,Active,20500,sneha.chatterjee@acmecorp.example
+EMP0565,Sanya Sinha,Female,1994-03-15,32,Customer Support,Support Trainee,L1,Delhi,Permanent,2024-02-18,2.8,Kiran Desai,Active,24500,sanya.sinha@acmecorp.example
+EMP0566,Ayaan Singh,Male,1985-07-29,41,Sales,Sales Manager,L4,Delhi,Permanent,2018-01-26,8.8,Vikas Malhotra,Active,108500,ayaan.singh@acmecorp.example
+EMP0567,Sandeep Mishra,Male,1992-03-29,34,Engineering,Software Trainee,L1,Delhi,Permanent,2015-08-07,11.3,Meenakshi Rao,Active,23000,sandeep.mishra@acmecorp.example
+EMP0568,Aanya Mukherjee,Female,1977-10-29,49,Human Resources,HR Executive,L2,Bengaluru,Permanent,2016-08-17,10.3,Arvind Menon,Active,41500,aanya.mukherjee@acmecorp.example
+EMP0569,Ishaan Jain,Male,1998-02-27,28,Operations,Operations Executive,L2,Mumbai,Probation,2026-09-16,0.2,Farah Siddiqui,Active,38500,ishaan.jain@acmecorp.example
+EMP0570,Yash Ghosh,Male,1983-04-06,43,Customer Support,Support Trainee,L1,Delhi,Permanent,2015-10-04,11.2,Tapan Ghosh,Active,27000,yash.ghosh@acmecorp.example
+EMP0571,Radhika Roy,Female,1981-11-15,45,Sales,Sales Executive,L2,Kolkata,Permanent,2013-04-24,13.6,Vikas Malhotra,Active,32000,radhika.roy@acmecorp.example
+EMP0572,Madhuri Yadav,Female,1983-11-19,43,Engineering,Software Trainee,L1,Chennai,Permanent,2015-06-11,11.5,Rahul Bhattacharya,Active,23000,madhuri.yadav@acmecorp.example
+EMP0573,Neha Mukherjee,Female,1996-05-10,30,Sales,Sales Manager,L4,Delhi,Contract,2021-01-15,5.9,Vikas Malhotra,Active,128000,neha.mukherjee@acmecorp.example
+EMP0574,Kavya Mukherjee,Female,1979-08-17,47,Sales,Sales Manager,L4,Kolkata,Permanent,2012-05-16,14.5,Sunita Kapoor,Active,116000,kavya.mukherjee@acmecorp.example
+EMP0575,Neeraj Singh,Male,1994-03-16,32,Marketing,Marketing Trainee,L1,Bengaluru,Permanent,2018-07-30,8.3,Pooja Khanna,Active,24500,neeraj.singh@acmecorp.example
+EMP0576,Shreya Ghosh,Female,1984-08-24,42,Marketing,Marketing Manager,L4,Kolkata,Permanent,2019-07-29,7.3,Anirban Sen,Active,83500,shreya.ghosh@acmecorp.example
+EMP0577,Soumya Pillai,Male,1992-12-05,33,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2015-11-09,11.1,Pooja Khanna,Active,23000,soumya.pillai@acmecorp.example
+EMP0578,Sanya Saha,Female,1985-04-08,41,Finance,Accounts Trainee,L1,Delhi,Permanent,2019-08-14,7.3,Rekha Agarwal,Active,27000,sanya.saha@acmecorp.example
+EMP0579,Meera Iyer,Female,1969-01-09,57,Customer Support,Head of Support,L5,Kolkata,Permanent,2013-07-29,13.3,Kiran Desai,Active,197500,meera.iyer@acmecorp.example
+EMP0580,Swati Sharma,Female,1995-02-08,31,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2025-04-13,1.6,Sunita Kapoor,Active,56500,swati.sharma@acmecorp.example
+EMP0581,Sunita Mehta,Female,1988-02-22,38,Sales,Sales Executive,L2,Bengaluru,Permanent,2014-10-11,12.1,Vikas Malhotra,Active,46000,sunita.mehta@acmecorp.example
+EMP0582,Deepa Menon,Female,1992-09-03,34,Sales,Senior Sales Executive,L3,Bengaluru,Permanent,2018-01-27,8.8,Sunita Kapoor,Active,65500,deepa.menon@acmecorp.example
+EMP0583,Neha Verma,Female,1978-10-22,48,Engineering,Engineering Manager,L4,Kolkata,Contract,2016-02-25,10.8,Rahul Bhattacharya,Active,104500,neha.verma@acmecorp.example
+EMP0584,Sunita Nair,Female,1987-02-17,39,Customer Support,Support Manager,L4,Mumbai,Permanent,2019-01-25,7.8,Tapan Ghosh,Active,103000,sunita.nair@acmecorp.example
+EMP0585,Sunita Mishra,Female,1990-07-31,36,Operations,Senior Operations Executive,L3,Kolkata,Permanent,2014-10-02,12.2,Sandeep Joshi,Active,77000,sunita.mishra@acmecorp.example
+EMP0586,Karan Sharma,Male,1987-05-25,39,Engineering,Software Engineer,L2,Kolkata,Permanent,2014-04-08,12.6,Meenakshi Rao,Active,30000,karan.sharma@acmecorp.example
+EMP0587,Pooja Pandey,Female,1988-03-08,38,Sales,Sales Executive,L2,Pune,Permanent,2019-06-16,7.5,Vikas Malhotra,Active,36000,pooja.pandey@acmecorp.example
+EMP0588,Debashis Malhotra,Male,1984-08-09,42,Finance,Accounts Trainee,L1,Chennai,Permanent,2016-08-24,10.3,Rekha Agarwal,Active,21000,debashis.malhotra@acmecorp.example
+EMP0589,Madhuri Menon,Female,1994-11-21,32,Sales,Sales Trainee,L1,Mumbai,Contract,2022-02-26,4.8,Vikas Malhotra,Active,22500,madhuri.menon@acmecorp.example
+EMP0590,Sunita Kumar,Female,1983-09-19,43,Finance,Finance Manager,L4,Delhi,Permanent,2014-04-03,12.7,Rekha Agarwal,Active,87500,sunita.kumar@acmecorp.example
+EMP0591,Deepa Kumar,Female,1990-02-05,36,Engineering,Senior Software Engineer,L3,Bengaluru,Permanent,2012-08-11,14.3,Meenakshi Rao,Active,69500,deepa.kumar@acmecorp.example
+EMP0592,Soumya Kumar,Male,1986-05-11,40,Sales,Sales Executive,L2,Kolkata,Permanent,2015-10-04,11.2,Vikas Malhotra,Active,38500,soumya.kumar@acmecorp.example
+EMP0593,Ananya Mukherjee,Female,1974-09-24,52,Marketing,Senior Marketing Executive,L3,Kolkata,Permanent,2014-07-25,12.4,Anirban Sen,Active,54500,ananya.mukherjee@acmecorp.example
+EMP0594,Dev Reddy,Male,1985-04-03,41,Customer Support,Support Executive,L2,Kolkata,Permanent,2019-03-31,7.7,Tapan Ghosh,Active,31500,dev.reddy@acmecorp.example
+EMP0595,Meera Sharma,Female,1987-07-28,39,Sales,Sales Trainee,L1,Kolkata,Permanent,2012-04-06,14.7,Sunita Kapoor,Active,19000,meera.sharma@acmecorp.example
+EMP0596,Abhishek Pandey,Male,1991-02-04,35,Operations,Operations Trainee,L1,Bengaluru,Probation,2026-11-06,0.1,Sandeep Joshi,Active,26000,abhishek.pandey@acmecorp.example
+EMP0597,Kunal Malhotra,Male,1988-11-25,38,Engineering,Software Engineer,L2,Bengaluru,Permanent,2014-03-04,12.7,Meenakshi Rao,Active,33500,kunal.malhotra@acmecorp.example
+EMP0598,Yash Sinha,Male,1993-02-17,33,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2019-06-24,7.4,Vikas Malhotra,Active,72500,yash.sinha@acmecorp.example
+EMP0599,Harsh Mishra,Male,1983-07-11,43,Engineering,Software Trainee,L1,Bengaluru,Permanent,2017-11-14,9,Meenakshi Rao,Active,20000,harsh.mishra@acmecorp.example
+EMP0600,Harsh Iyer,Male,1982-03-05,44,Marketing,Marketing Trainee,L1,Kolkata,Permanent,2015-10-10,11.1,Anirban Sen,Active,28500,harsh.iyer@acmecorp.example
+EMP0601,Sandeep Rao,Male,1990-02-25,36,Engineering,Software Trainee,L1,Kolkata,Contract,2012-06-02,14.5,Rahul Bhattacharya,Active,21500,sandeep.rao@acmecorp.example
+EMP0602,Isha Chopra,Female,1992-10-05,34,Human Resources,Senior HR Executive,L3,Pune,Permanent,2016-08-14,10.3,Nandini Bose,Active,57000,isha.chopra@acmecorp.example
+EMP0603,Neeraj Kumar,Male,1987-02-15,39,Sales,Sales Executive,L2,Kolkata,Permanent,2013-08-16,13.3,Vikas Malhotra,Active,34500,neeraj.kumar@acmecorp.example
+EMP0604,Suresh Kapoor,Male,2001-05-14,25,Operations,Operations Executive,L2,Kolkata,Permanent,2025-01-09,1.9,Farah Siddiqui,Active,42500,suresh.kapoor@acmecorp.example
+EMP0605,Ananya Verma,Female,1997-11-12,29,Operations,Operations Executive,L2,Delhi,Permanent,2024-03-10,2.7,Sandeep Joshi,Active,31500,ananya.verma@acmecorp.example
+EMP0606,Divya Menon,Female,1987-07-22,39,Sales,Senior Sales Executive,L3,Kolkata,Permanent,2014-09-18,12.2,Sunita Kapoor,Active,58000,divya.menon@acmecorp.example
+EMP0607,Kunal Gupta,Male,1989-12-17,36,Finance,Accounts Executive,L2,Kolkata,Permanent,2014-02-06,12.8,Suresh Iyer,Active,44000,kunal.gupta@acmecorp.example
+EMP0608,Swati Agarwal,Female,2003-11-09,23,Finance,Accounts Executive,L2,Hyderabad,Probation,2026-06-08,0.5,Suresh Iyer,Active,32000,swati.agarwal@acmecorp.example
+EMP0609,Aarav Jain,Male,1984-06-29,42,Engineering,Engineering Manager,L4,Hyderabad,Permanent,2020-01-31,6.8,Meenakshi Rao,On Leave,99500,aarav.jain@acmecorp.example
+EMP0610,Sanya Singh,Female,1995-01-21,31,Customer Support,Senior Support Executive,L3,Bengaluru,Permanent,2016-12-25,9.9,Tapan Ghosh,Active,68500,sanya.singh@acmecorp.example
+EMP0611,Aditya Kulkarni,Male,1995-09-14,31,Operations,Senior Operations Executive,L3,Delhi,Permanent,2025-02-28,1.8,Sandeep Joshi,Active,64000,aditya.kulkarni@acmecorp.example
+EMP0612,Kavya Patel,Female,1990-10-04,36,Engineering,Director - Engineering,L5,Chennai,Permanent,2025-12-22,0.9,Meenakshi Rao,Active,194000,kavya.patel@acmecorp.example
+EMP0613,Nikhil Verma,Male,1993-08-09,33,Engineering,Software Trainee,L1,Mumbai,Permanent,2021-10-09,5.1,Meenakshi Rao,Active,24500,nikhil.verma@acmecorp.example
+EMP0614,Karan Kapoor,Male,1995-03-20,31,Customer Support,Support Executive,L2,Bengaluru,Permanent,2019-12-01,7,Tapan Ghosh,On Notice,36000,karan.kapoor@acmecorp.example
+EMP0615,Aarav Agarwal,Male,1980-02-22,46,Engineering,Software Trainee,L1,Hyderabad,Permanent,2016-07-07,10.4,Meenakshi Rao,Active,29000,aarav.agarwal@acmecorp.example
+EMP0616,Sanya Joshi,Female,1976-09-16,50,Marketing,Marketing Manager,L4,Mumbai,Contract,2015-01-22,11.9,Anirban Sen,On Notice,94500,sanya.joshi@acmecorp.example
+EMP0617,Suresh Mukherjee,Male,1979-04-22,47,Operations,Operations Trainee,L1,Mumbai,Permanent,2013-10-02,13.2,Sandeep Joshi,On Leave,22500,suresh.mukherjee@acmecorp.example
+EMP0618,Ayaan Mukherjee,Male,2000-05-18,26,Engineering,Software Engineer,L2,Mumbai,Permanent,2024-12-11,2,Meenakshi Rao,Active,34000,ayaan.mukherjee@acmecorp.example
+EMP0619,Harsh Mukherjee,Male,1988-10-30,38,Marketing,Marketing Trainee,L1,Pune,Permanent,2013-10-08,13.1,Anirban Sen,Active,23000,harsh.mukherjee@acmecorp.example
+EMP0620,Pooja Sen,Female,1985-10-14,41,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2013-11-19,13,Meenakshi Rao,Active,72500,pooja.sen@acmecorp.example
+EMP0621,Nikhil Naidu,Male,1999-01-21,27,Engineering,Engineering Manager,L4,Bengaluru,Permanent,2025-10-22,1.1,Rahul Bhattacharya,Active,94500,nikhil.naidu@acmecorp.example
+EMP0622,Anita Naidu,Female,1980-12-09,45,Sales,Regional Sales Head,L5,Kolkata,Permanent,2024-11-02,2.1,Vikas Malhotra,Active,176500,anita.naidu@acmecorp.example
+EMP0623,Soumya Bhat,Male,1989-02-13,37,Finance,Senior Accountant,L3,Mumbai,Permanent,2021-12-10,5,Suresh Iyer,On Notice,53000,soumya.bhat@acmecorp.example
+EMP0624,Isha Mehta,Female,1982-04-16,44,Customer Support,Support Executive,L2,Delhi,Permanent,2014-08-10,12.3,Tapan Ghosh,Active,37000,isha.mehta@acmecorp.example
+EMP0625,Kunal Dutta,Male,1993-06-02,33,Sales,Sales Manager,L4,Pune,Permanent,2016-12-04,10,Vikas Malhotra,Active,105000,kunal.dutta@acmecorp.example
+EMP0626,Sanya Rao,Female,1998-10-30,28,Engineering,Software Engineer,L2,Delhi,Permanent,2021-11-07,5.1,Meenakshi Rao,Active,45500,sanya.rao@acmecorp.example
+EMP0627,Riya Iyer,Female,1995-01-02,31,Engineering,Software Trainee,L1,Hyderabad,Permanent,2016-04-20,10.6,Meenakshi Rao,Active,18000,riya.iyer@acmecorp.example
+EMP0628,Suresh Roy,Male,1990-09-22,36,Engineering,Software Trainee,L1,Kolkata,Probation,2026-10-14,0.1,Rahul Bhattacharya,On Leave,26500,suresh.roy@acmecorp.example
+EMP0629,Vikram Malhotra,Male,1989-07-29,37,Finance,Senior Accountant,L3,Mumbai,Permanent,2022-02-16,4.8,Suresh Iyer,Active,58500,vikram.malhotra@acmecorp.example
+EMP0630,Riya Verma,Female,1997-09-10,29,Marketing,Marketing Executive,L2,Mumbai,Probation,2026-11-11,0.1,Pooja Khanna,Active,36000,riya.verma@acmecorp.example
+EMP0631,Karan Naidu,Male,2003-04-15,23,Sales,Sales Manager,L4,Kolkata,Permanent,2025-03-20,1.7,Vikas Malhotra,Active,107500,karan.naidu@acmecorp.example
+EMP0632,Aarav Pandey,Male,1991-04-13,35,Finance,Accounts Executive,L2,Kolkata,Permanent,2026-05-08,0.6,Rekha Agarwal,Active,35500,aarav.pandey@acmecorp.example
+EMP0633,Vikram Mishra,Male,1996-05-05,30,Engineering,Software Engineer,L2,Kolkata,Permanent,2020-10-11,6.1,Meenakshi Rao,Active,40500,vikram.mishra@acmecorp.example
+EMP0634,Tanvi Sen,Female,1991-12-05,34,Finance,Accounts Trainee,L1,Mumbai,Permanent,2024-01-03,2.9,Rekha Agarwal,Active,24500,tanvi.sen@acmecorp.example
+EMP0635,Arjun Shah,Male,1986-12-08,39,Finance,Accounts Executive,L2,Kolkata,Permanent,2016-05-14,10.5,Rekha Agarwal,Active,41000,arjun.shah@acmecorp.example
+EMP0636,Tanya Bhat,Female,1986-10-18,40,Customer Support,Support Trainee,L1,Kolkata,Permanent,2021-12-23,4.9,Tapan Ghosh,Active,18500,tanya.bhat@acmecorp.example
+EMP0637,Priya Singh,Female,1997-04-13,29,Finance,Accounts Executive,L2,Kolkata,Permanent,2023-12-09,3,Suresh Iyer,Active,30500,priya.singh@acmecorp.example
+EMP0638,Divya Sen,Female,1991-06-08,35,Engineering,Software Engineer,L2,Bengaluru,Permanent,2019-09-18,7.2,Meenakshi Rao,Active,37500,divya.sen@acmecorp.example
+EMP0639,Madhuri Patel,Female,1976-03-26,50,Engineering,Senior Software Engineer,L3,Chennai,Contract,2015-09-29,11.2,Rahul Bhattacharya,Active,61000,madhuri.patel@acmecorp.example
+EMP0640,Sneha Iyer,Female,1999-05-19,27,Operations,Operations Trainee,L1,Mumbai,Permanent,2020-07-17,6.4,Sandeep Joshi,Active,30000,sneha.iyer@acmecorp.example
+EMP0641,Rekha Yadav,Female,1990-02-27,36,Sales,Sales Manager,L4,Bengaluru,Permanent,2014-03-21,12.7,Vikas Malhotra,Active,89000,rekha.yadav@acmecorp.example
+EMP0642,Aanya Chowdhury,Female,1987-08-05,39,Operations,Operations Executive,L2,Hyderabad,Permanent,2023-01-06,3.9,Farah Siddiqui,Active,33500,aanya.chowdhury@acmecorp.example
+EMP0643,Gaurav Chatterjee,Male,1990-06-06,36,Customer Support,Support Trainee,L1,Bengaluru,Permanent,2026-03-03,0.7,Kiran Desai,Active,29500,gaurav.chatterjee@acmecorp.example
+EMP0644,Aanya Rao,Female,1996-10-22,30,Customer Support,Support Trainee,L1,Kolkata,Permanent,2020-03-16,6.7,Tapan Ghosh,Active,25500,aanya.rao@acmecorp.example
+EMP0645,Pranav Sen,Male,1992-02-26,34,Finance,Accounts Executive,L2,Bengaluru,Permanent,2020-11-22,6,Rekha Agarwal,Active,31000,pranav.sen@acmecorp.example
+EMP0646,Isha Roy,Female,1993-09-22,33,Sales,Sales Executive,L2,Bengaluru,Permanent,2017-09-06,9.2,Sunita Kapoor,Active,43500,isha.roy@acmecorp.example
+EMP0647,Aarav Chowdhury,Male,1992-02-23,34,Human Resources,HR Executive,L2,Bengaluru,Permanent,2025-01-19,1.9,Arvind Menon,Active,40500,aarav.chowdhury@acmecorp.example
+EMP0648,Zoya Das,Female,1989-05-17,37,Finance,Finance Manager,L4,Chennai,Permanent,2016-07-02,10.4,Rekha Agarwal,Active,120000,zoya.das@acmecorp.example
+EMP0649,Swati Banerjee,Female,1986-08-28,40,Finance,Accounts Executive,L2,Mumbai,Permanent,2015-08-29,11.3,Suresh Iyer,Active,42500,swati.banerjee@acmecorp.example
+EMP0650,Kunal Chopra,Male,1978-04-10,48,Sales,Sales Executive,L2,Chennai,Permanent,2015-06-30,11.4,Sunita Kapoor,On Notice,36500,kunal.chopra@acmecorp.example
+EMP0651,Anil Dutta,Male,1997-11-27,29,Sales,Sales Executive,L2,Hyderabad,Permanent,2022-07-26,4.3,Sunita Kapoor,Active,46000,anil.dutta@acmecorp.example
+EMP0652,Anjali Sharma,Female,1989-03-15,37,Operations,Senior Operations Executive,L3,Bengaluru,Permanent,2017-06-02,9.5,Sandeep Joshi,Active,54500,anjali.sharma@acmecorp.example
+EMP0653,Sunita Banerjee,Female,1989-06-13,37,Engineering,Software Trainee,L1,Hyderabad,Permanent,2021-07-10,5.4,Rahul Bhattacharya,Active,26500,sunita.banerjee@acmecorp.example
+EMP0654,Anjali Patel,Female,1997-10-12,29,Sales,Sales Executive,L2,Mumbai,Probation,2026-10-03,0.2,Sunita Kapoor,Active,36000,anjali.patel@acmecorp.example
+EMP0655,Madhuri Nair,Female,1990-10-20,36,Engineering,Software Engineer,L2,Mumbai,Permanent,2014-03-02,12.7,Rahul Bhattacharya,Active,32500,madhuri.nair@acmecorp.example
+EMP0656,Anjali Singh,Female,1999-09-10,27,Customer Support,Senior Support Executive,L3,Hyderabad,Permanent,2023-03-07,3.7,Tapan Ghosh,Active,50500,anjali.singh@acmecorp.example
+EMP0657,Priya Mukherjee,Female,1976-10-29,50,Engineering,Engineering Manager,L4,Kolkata,Permanent,2013-05-03,13.6,Rahul Bhattacharya,Active,127000,priya.mukherjee@acmecorp.example
+EMP0658,Soumya Menon,Male,1992-03-22,34,Finance,Accounts Trainee,L1,Delhi,Permanent,2024-05-26,2.5,Suresh Iyer,Active,20500,soumya.menon@acmecorp.example
+EMP0659,Sahil Thakur,Male,1989-12-27,36,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2018-05-25,8.5,Meenakshi Rao,Active,57000,sahil.thakur@acmecorp.example
+EMP0660,Abhishek Bhat,Male,1984-06-24,42,Sales,Sales Executive,L2,Pune,Permanent,2021-06-28,5.4,Vikas Malhotra,Active,44000,abhishek.bhat@acmecorp.example
+EMP0661,Aditi Sharma,Female,1990-10-26,36,Engineering,Software Trainee,L1,Delhi,Permanent,2012-08-11,14.3,Rahul Bhattacharya,On Notice,27000,aditi.sharma@acmecorp.example
+EMP0662,Vikram Kulkarni,Male,1982-08-29,44,Human Resources,HR Executive,L2,Delhi,Permanent,2012-03-21,14.7,Arvind Menon,Active,46000,vikram.kulkarni@acmecorp.example
+EMP0663,Nisha Roy,Female,1988-06-09,38,Engineering,Software Engineer,L2,Pune,Contract,2012-08-14,14.3,Rahul Bhattacharya,Active,36500,nisha.roy@acmecorp.example
+EMP0664,Ayaan Menon,Male,1985-06-24,41,Sales,Sales Executive,L2,Hyderabad,Permanent,2018-04-12,8.6,Sunita Kapoor,Active,46500,ayaan.menon@acmecorp.example
+EMP0665,Yash Desai,Male,1983-11-19,43,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2012-10-23,14.1,Sunita Kapoor,Active,55500,yash.desai@acmecorp.example
+EMP0666,Riya Singh,Female,1986-08-24,40,Customer Support,Support Manager,L4,Bengaluru,Permanent,2017-11-05,9.1,Kiran Desai,Active,95000,riya.singh@acmecorp.example
+EMP0667,Nikhil Saha,Male,1984-08-10,42,Human Resources,Senior HR Executive,L3,Mumbai,Permanent,2023-05-02,3.6,Nandini Bose,Active,75000,nikhil.saha@acmecorp.example
+EMP0668,Nisha Kapoor,Female,1988-06-27,38,Engineering,Software Engineer,L2,Delhi,Permanent,2023-04-17,3.6,Rahul Bhattacharya,Active,49500,nisha.kapoor@acmecorp.example
+EMP0669,Anita Agarwal,Female,1995-02-15,31,Sales,Sales Executive,L2,Delhi,Permanent,2022-11-16,4,Vikas Malhotra,Active,39000,anita.agarwal@acmecorp.example
+EMP0670,Karan Dutta,Male,1999-05-16,27,Finance,Accounts Executive,L2,Hyderabad,Permanent,2022-10-24,4.1,Suresh Iyer,On Notice,48500,karan.dutta@acmecorp.example
+EMP0671,Harsh Chopra,Male,1981-04-26,45,Operations,Senior Operations Executive,L3,Bengaluru,Permanent,2018-09-09,8.2,Sandeep Joshi,Active,75500,harsh.chopra@acmecorp.example
+EMP0672,Priya Chatterjee,Female,1998-01-09,28,Engineering,Software Trainee,L1,Pune,Permanent,2025-10-18,1.1,Meenakshi Rao,Active,29500,priya.chatterjee@acmecorp.example
+EMP0673,Varun Sinha,Male,1983-09-05,43,Engineering,Software Trainee,L1,Bengaluru,Permanent,2016-09-28,10.2,Meenakshi Rao,Active,21500,varun.sinha@acmecorp.example
+EMP0674,Siddharth Dutta,Male,1989-09-01,37,Marketing,Marketing Trainee,L1,Bengaluru,Permanent,2018-07-27,8.3,Anirban Sen,Active,30000,siddharth.dutta@acmecorp.example
+EMP0675,Nisha Rao,Female,1988-04-07,38,Engineering,Software Trainee,L1,Chennai,Permanent,2012-07-06,14.4,Meenakshi Rao,Active,22500,nisha.rao@acmecorp.example
+EMP0676,Radhika Kumar,Female,1994-05-29,32,Marketing,Senior Marketing Executive,L3,Pune,Permanent,2020-07-19,6.4,Pooja Khanna,Active,59000,radhika.kumar@acmecorp.example
+EMP0677,Karan Patel,Male,1980-07-17,46,Engineering,Senior Software Engineer,L3,Kolkata,Permanent,2013-08-19,13.3,Meenakshi Rao,Active,50000,karan.patel@acmecorp.example
+EMP0678,Kunal Thakur,Male,1982-11-12,44,Customer Support,Support Trainee,L1,Mumbai,Permanent,2013-10-10,13.1,Tapan Ghosh,On Leave,29000,kunal.thakur@acmecorp.example
+EMP0679,Pallavi Agarwal,Female,1992-09-05,34,Human Resources,HR Executive,L2,Mumbai,Permanent,2015-06-28,11.4,Nandini Bose,Active,49500,pallavi.agarwal@acmecorp.example
+EMP0680,Ayaan Kapoor,Male,1989-06-28,37,Human Resources,HR Trainee,L1,Pune,Permanent,2012-04-10,14.6,Nandini Bose,Active,24500,ayaan.kapoor@acmecorp.example
+EMP0681,Neha Pillai,Female,1990-02-20,36,Operations,Operations Trainee,L1,Hyderabad,Permanent,2014-06-24,12.4,Sandeep Joshi,Active,25000,neha.pillai@acmecorp.example
+EMP0682,Aarav Roy,Male,2000-07-26,26,Customer Support,Support Trainee,L1,Pune,Probation,2026-11-06,0.1,Kiran Desai,Active,29500,aarav.roy@acmecorp.example
+EMP0683,Dev Agarwal,Male,1989-04-07,37,Sales,Sales Executive,L2,Mumbai,Permanent,2020-07-21,6.4,Sunita Kapoor,On Leave,43000,dev.agarwal@acmecorp.example
+EMP0684,Kunal Kulkarni,Male,1993-04-20,33,Finance,Senior Accountant,L3,Chennai,Permanent,2020-01-20,6.9,Suresh Iyer,Active,67000,kunal.kulkarni@acmecorp.example
+EMP0685,Manish Rao,Male,1982-08-22,44,Customer Support,Support Executive,L2,Hyderabad,Permanent,2014-06-13,12.5,Tapan Ghosh,Active,35500,manish.rao@acmecorp.example
+EMP0686,Ayaan Das,Male,1985-01-09,41,Sales,Senior Sales Executive,L3,Mumbai,Permanent,2025-12-15,1,Vikas Malhotra,Active,69500,ayaan.das@acmecorp.example
+EMP0687,Sneha Malhotra,Female,1996-01-22,30,Human Resources,HR Executive,L2,Mumbai,Permanent,2021-09-17,5.2,Nandini Bose,Active,30500,sneha.malhotra@acmecorp.example
+EMP0688,Sanya Shah,Female,1992-09-19,34,Operations,Operations Trainee,L1,Mumbai,Permanent,2019-05-13,7.6,Farah Siddiqui,Active,19000,sanya.shah@acmecorp.example
+EMP0689,Madhuri Das,Female,2003-03-16,23,Engineering,Software Engineer,L2,Delhi,Probation,2026-07-26,0.3,Meenakshi Rao,Active,32500,madhuri.das@acmecorp.example
+EMP0690,Siddharth Rao,Male,1980-07-09,46,Sales,Sales Executive,L2,Kolkata,Permanent,2017-11-26,9,Sunita Kapoor,Active,32000,siddharth.rao@acmecorp.example
+EMP0691,Swati Kapoor,Female,1982-01-11,44,Human Resources,Senior HR Executive,L3,Kolkata,Permanent,2019-12-26,6.9,Nandini Bose,Active,71000,swati.kapoor@acmecorp.example
+EMP0692,Suresh Jain,Male,1989-05-10,37,Engineering,Software Engineer,L2,Hyderabad,Probation,2026-08-05,0.3,Meenakshi Rao,Active,36500,suresh.jain@acmecorp.example
+EMP0693,Aarav Kapoor,Male,1979-11-14,47,Engineering,Senior Software Engineer,L3,Chennai,Permanent,2016-08-25,10.3,Meenakshi Rao,Active,62000,aarav.kapoor@acmecorp.example
+EMP0694,Neha Agarwal,Female,1987-03-10,39,Engineering,Engineering Manager,L4,Kolkata,Permanent,2022-11-20,4,Meenakshi Rao,Active,108000,neha.agarwal@acmecorp.example
+EMP0695,Priya Jain,Female,1980-05-05,46,Operations,Operations Trainee,L1,Mumbai,Contract,2014-12-10,12,Sandeep Joshi,Active,23500,priya.jain@acmecorp.example
+EMP0696,Shreya Mukherjee,Female,1989-06-23,37,Sales,Sales Executive,L2,Mumbai,Permanent,2012-07-20,14.4,Vikas Malhotra,Active,41500,shreya.mukherjee@acmecorp.example
+EMP0697,Amit Pandey,Male,1992-08-11,34,Operations,Senior Operations Executive,L3,Hyderabad,Permanent,2016-11-11,10.1,Sandeep Joshi,Active,72500,amit.pandey@acmecorp.example
+EMP0698,Rekha Mishra,Female,1974-03-07,52,Customer Support,Support Manager,L4,Hyderabad,Permanent,2014-09-08,12.2,Kiran Desai,Active,122000,rekha.mishra@acmecorp.example
+EMP0699,Harsh Agarwal,Male,1992-03-20,34,Engineering,Software Trainee,L1,Mumbai,Permanent,2024-12-12,2,Meenakshi Rao,Active,28500,harsh.agarwal@acmecorp.example
+EMP0700,Rohan Sinha,Male,1988-04-05,38,Operations,Operations Executive,L2,Pune,Permanent,2020-09-02,6.2,Farah Siddiqui,On Notice,37000,rohan.sinha@acmecorp.example
