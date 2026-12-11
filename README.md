@@ -63,8 +63,9 @@ Through this project, we aim to gain practical experience in:
 
 ## 👥 Contributors
 
-- **[Your Name]**
-- **[Friend's Name]**
+- **[Sunit Modak]**
+- **[Roshan Kumar Mahato]**
+- **[Soumyadeeep Pal]**
 
 ## 🎯 Project Purpose
 
